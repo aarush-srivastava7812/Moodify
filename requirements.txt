@@ -1,0 +1,9 @@
+streamlit
+pandas
+scikit-learn
+numpy
+transformers>=4.30,<5
+torch
+faiss-cpu
+xgboost
+pyarrow
