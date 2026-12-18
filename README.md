@@ -1,5 +1,9 @@
 # Moodify 🎵
 
+[Local recording analysis](docs/analysis-backend.md) Â· [Source separation and evaluation](docs/isolation.md) Â· [Web app](apps/web/) Â· [Catalog service](services/catalog/)
+
+The original recommendation project continues below.
+
 ## What it does
 Moodify is a local, content-based music recommendation engine that takes a text-based mood description and suggests matching songs from a local dataset. It bypasses the need for external APIs by processing and searching through pre-computed audio features to find tracks that mathematically align with your emotional state.
 

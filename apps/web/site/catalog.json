@@ -1,0 +1,1139 @@
+[
+  {
+    "title": "Chak De India",
+    "artist": "Sukhwinder Singh, Salim Merchant, Marianne D'Cruz",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "energetic",
+      "uplifting",
+      "fast"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/0.jpg"
+  },
+  {
+    "title": "Tum Se Hi",
+    "artist": "Mohit Chauhan",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "calm"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/1.jpg"
+  },
+  {
+    "title": "Khuda Jaane",
+    "artist": "Shilpa Rao, KK",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "happy"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/2.jpg"
+  },
+  {
+    "title": "Tujh Mein Rab Dikhta Hai",
+    "artist": "Roop Kumar Rathod",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "calm",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/3.jpg"
+  },
+  {
+    "title": "Haule Haule",
+    "artist": "Sukhwinder Singh",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "happy",
+      "calm"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/4.jpg"
+  },
+  {
+    "title": "Teri Ore",
+    "artist": "Rahat Fateh Ali Khan, Shreya Ghoshal",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "calm",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/5.jpg"
+  },
+  {
+    "title": "Jai Ho",
+    "artist": "Sukhwinder Singh, Tanvi Shah, Mahalakshmi Iyer, Vijay Prakash",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "energetic",
+      "uplifting",
+      "fast"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/6.jpg"
+  },
+  {
+    "title": "Tum Mile",
+    "artist": "Neeraj Shridhar",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "happy"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/7.jpg"
+  },
+  {
+    "title": "Iktara",
+    "artist": "Kavita Seth, Amitabh Bhattacharya",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "calm",
+      "melancholic"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/8.jpg"
+  },
+  {
+    "title": "Pee Loon",
+    "artist": "Mohit Chauhan",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "calm",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/9.jpg"
+  },
+  {
+    "title": "Chikni Chameli",
+    "artist": "Shreya Ghoshal",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "party",
+      "energetic",
+      "fast"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/10.jpg"
+  },
+  {
+    "title": "Abhi Mujh Mein Kahin",
+    "artist": "Sonu Nigam",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "slow",
+      "melancholic"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/11.jpg"
+  },
+  {
+    "title": "Phir Se Ud Chala",
+    "artist": "Mohit Chauhan",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "calm",
+      "uplifting"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/12.jpg"
+  },
+  {
+    "title": "Saibo",
+    "artist": "Shreya Ghoshal, Tochi Raina",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "calm",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/13.jpg"
+  },
+  {
+    "title": "Senorita",
+    "artist": "Farhan Akhtar, Hrithik Roshan, Abhay Deol",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "party",
+      "happy",
+      "energetic"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/14.jpg"
+  },
+  {
+    "title": "Raabta",
+    "artist": "Arijit Singh",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "calm",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/15.jpg"
+  },
+  {
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "sad",
+      "melancholic",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/16.jpg"
+  },
+  {
+    "title": "Chahun Main Ya Naa",
+    "artist": "Palak Muchhal, Arijit Singh",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "calm"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/17.jpg"
+  },
+  {
+    "title": "Zinda",
+    "artist": "Siddharth Mahadevan",
+    "tags": [
+      "bollywood",
+      "rock",
+      "hindi",
+      "sung",
+      "energetic",
+      "uplifting",
+      "fast"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/18.jpg"
+  },
+  {
+    "title": "Bhaag Milkha Bhaag",
+    "artist": "Arif Lohar",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "energetic",
+      "uplifting"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/19.jpg"
+  },
+  {
+    "title": "Tum Tak",
+    "artist": "Javed Ali, Keerthi Sagathia, A.V. Pooja",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "happy"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/20.jpg"
+  },
+  {
+    "title": "Dilliwaali Girlfriend",
+    "artist": "Arijit Singh, Sunidhi Chauhan",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "party",
+      "happy",
+      "energetic",
+      "fast"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/21.jpg"
+  },
+  {
+    "title": "Mast Magan",
+    "artist": "Arijit Singh, Chinmayi Sripaada",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "calm",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/22.jpg"
+  },
+  {
+    "title": "Besharmi Ki Height",
+    "artist": "Benny Dayal, Shalmali Kholgade",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "party",
+      "energetic",
+      "fast"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/23.jpg"
+  },
+  {
+    "title": "Jeena Jeena",
+    "artist": "Atif Aslam",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "calm",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/24.jpg"
+  },
+  {
+    "title": "Hamari Adhuri Kahani",
+    "artist": "Arijit Singh",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "melancholic",
+      "sad",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/25.jpg"
+  },
+  {
+    "title": "Agar Tum Saath Ho",
+    "artist": "Arijit Singh, Alka Yagnik",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "sad",
+      "melancholic",
+      "romantic",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/26.jpg"
+  },
+  {
+    "title": "Channa Mereya",
+    "artist": "Arijit Singh",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "sad",
+      "melancholic",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/27.jpg"
+  },
+  {
+    "title": "Nashe Si Chadh Gayi",
+    "artist": "Arijit Singh",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "party",
+      "energetic"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/28.jpg"
+  },
+  {
+    "title": "Sanam Re",
+    "artist": "Arijit Singh",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "melancholic",
+      "slow"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/29.jpg"
+  },
+  {
+    "title": "Sultan",
+    "artist": "Sukhwinder Singh, Shadab Faridi",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "energetic",
+      "uplifting"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/30.jpg"
+  },
+  {
+    "title": "Bulleya",
+    "artist": "Papon",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "romantic",
+      "melancholic"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/31.jpg"
+  },
+  {
+    "title": "Kar Har Maidaan Fateh",
+    "artist": "Sukhwinder Singh, Shreya Ghoshal",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "energetic",
+      "uplifting"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/32.jpg"
+  },
+  {
+    "title": "Apna Time Aayega",
+    "artist": "Ranveer Singh",
+    "tags": [
+      "bollywood",
+      "rap",
+      "hindi",
+      "sung",
+      "energetic",
+      "uplifting"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/33.jpg"
+  },
+  {
+    "title": "Param Sundari",
+    "artist": "Shreya Ghoshal",
+    "tags": [
+      "bollywood",
+      "hindi",
+      "sung",
+      "party",
+      "happy",
+      "energetic",
+      "fast"
+    ],
+    "absent": [
+      "rap",
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/34.jpg"
+  },
+  {
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "tags": [
+      "fast",
+      "energetic",
+      "dreamy",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/35.jpg"
+  },
+  {
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "tags": [
+      "happy",
+      "energetic",
+      "groovy",
+      "party",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/36.jpg"
+  },
+  {
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "tags": [
+      "energetic",
+      "adrenaline",
+      "rock",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/37.jpg"
+  },
+  {
+    "title": "The Nights",
+    "artist": "Avicii",
+    "tags": [
+      "energetic",
+      "happy",
+      "uplifting",
+      "edm",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/38.jpg"
+  },
+  {
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "tags": [
+      "calm",
+      "nostalgic",
+      "romantic",
+      "rock",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/39.jpg"
+  },
+  {
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "tags": [
+      "sad",
+      "uplifting",
+      "rock",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/40.jpg"
+  },
+  {
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "tags": [
+      "sad",
+      "calm",
+      "melancholic",
+      "rock",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/41.jpg"
+  },
+  {
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "tags": [
+      "happy",
+      "fast",
+      "energetic",
+      "pop",
+      "party",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/42.jpg"
+  },
+  {
+    "title": "Style",
+    "artist": "Taylor Swift",
+    "tags": [
+      "dreamy",
+      "pop",
+      "groovy",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/43.jpg"
+  },
+  {
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "tags": [
+      "sad",
+      "slow",
+      "melancholic",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/44.jpg"
+  },
+  {
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "tags": [
+      "romantic",
+      "calm",
+      "slow",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/45.jpg"
+  },
+  {
+    "title": "Photograph",
+    "artist": "Ed Sheeran",
+    "tags": [
+      "nostalgic",
+      "romantic",
+      "calm",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/46.jpg"
+  },
+  {
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "tags": [
+      "energetic",
+      "uplifting",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/47.jpg"
+  },
+  {
+    "title": "Unstoppable",
+    "artist": "Sia",
+    "tags": [
+      "uplifting",
+      "energetic",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/48.jpg"
+  },
+  {
+    "title": "Fireflies",
+    "artist": "Owl City",
+    "tags": [
+      "dreamy",
+      "nostalgic",
+      "pop",
+      "happy",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/49.jpg"
+  },
+  {
+    "title": "Sunflower",
+    "artist": "Post Malone, Swae Lee",
+    "tags": [
+      "groovy",
+      "calm",
+      "dreamy",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/50.jpg"
+  },
+  {
+    "title": "Midnight City",
+    "artist": "M83",
+    "tags": [
+      "dreamy",
+      "energetic",
+      "nostalgic",
+      "electronic",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/51.jpg"
+  },
+  {
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "tags": [
+      "happy",
+      "fast",
+      "energetic",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/52.jpg"
+  },
+  {
+    "title": "Ocean Eyes",
+    "artist": "Billie Eilish",
+    "tags": [
+      "calm",
+      "dreamy",
+      "slow",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/53.jpg"
+  },
+  {
+    "title": "Bad Guy",
+    "artist": "Billie Eilish",
+    "tags": [
+      "groovy",
+      "pop",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/54.jpg"
+  },
+  {
+    "title": "Wake Me Up",
+    "artist": "Avicii",
+    "tags": [
+      "energetic",
+      "uplifting",
+      "edm",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/55.jpg"
+  },
+  {
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "tags": [
+      "rap",
+      "adrenaline",
+      "energetic",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/56.jpg"
+  },
+  {
+    "title": "Stronger",
+    "artist": "Kanye West",
+    "tags": [
+      "rap",
+      "electronic",
+      "energetic",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental"
+    ],
+    "cover": "art/57.jpg"
+  },
+  {
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "tags": [
+      "rock",
+      "angry",
+      "energetic",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/58.jpg"
+  },
+  {
+    "title": "Sweet Disposition",
+    "artist": "The Temper Trap",
+    "tags": [
+      "dreamy",
+      "uplifting",
+      "indie",
+      "sung",
+      "english"
+    ],
+    "absent": [
+      "phonk",
+      "instrumental",
+      "rap"
+    ],
+    "cover": "art/59.jpg"
+  },
+  {
+    "title": "Time",
+    "artist": "Hans Zimmer",
+    "tags": [
+      "instrumental",
+      "cinematic",
+      "focused"
+    ],
+    "absent": [
+      "phonk",
+      "sung",
+      "rap"
+    ],
+    "cover": "art/60.jpg"
+  },
+  {
+    "title": "Cornfield Chase",
+    "artist": "Hans Zimmer",
+    "tags": [
+      "instrumental",
+      "cinematic",
+      "dreamy"
+    ],
+    "absent": [
+      "phonk",
+      "sung",
+      "rap"
+    ],
+    "cover": "art/61.jpg"
+  },
+  {
+    "title": "Clair de Lune",
+    "artist": "Claude Debussy",
+    "tags": [
+      "instrumental",
+      "calm",
+      "dreamy",
+      "classical"
+    ],
+    "absent": [
+      "phonk",
+      "sung",
+      "rap"
+    ],
+    "cover": "art/62.jpg"
+  },
+  {
+    "title": "Nuvole Bianche",
+    "artist": "Ludovico Einaudi",
+    "tags": [
+      "instrumental",
+      "calm",
+      "focused",
+      "piano"
+    ],
+    "absent": [
+      "phonk",
+      "sung",
+      "rap"
+    ],
+    "cover": "art/63.jpg"
+  },
+  {
+    "title": "Experience",
+    "artist": "Ludovico Einaudi",
+    "tags": [
+      "instrumental",
+      "cinematic",
+      "uplifting",
+      "piano"
+    ],
+    "absent": [
+      "phonk",
+      "sung",
+      "rap"
+    ],
+    "cover": "art/64.jpg"
+  }
+]

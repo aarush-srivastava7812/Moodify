@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Adrenaline and driving",
+    "query": "I want something that makes me feel like I'm racing through an empty city at night. A mixture of medium and fast-paced songs, with addictive beats and powerful buildups. No phonk, excessive screaming or overly repetitive EDM. Any language is fine."
+  },
+  {
+    "name": "Emotional contradiction",
+    "query": "I'm feeling sad, but I don't want songs that make me feel worse. Give me something slightly melancholic that gradually makes me feel hopeful and energetic. Prefer meaningful lyrics, no heartbreak songs."
+  },
+  {
+    "name": "Hinglish",
+    "query": "Aaj mood thoda off hai, kuch aise gaane chahiye jo starting mein peaceful ho but dheere dheere energy badhaye. Hindi aur English dono chalega, bas Arijit Singh nahi, breakup songs nahi aur zyada loud bhi nahi."
+  },
+  {
+    "name": "Multiple strict exclusions",
+    "query": "Give me energetic pop and alternative rock songs released between 2010 and 2022. Exclude Imagine Dragons, Taylor Swift, anything containing remix, slowed or live in the title, and completely instrumental tracks."
+  },
+  {
+    "name": "Cinematic excitement",
+    "query": "Something that makes me feel like the main character in a movie who's about to achieve something impossible. Powerful orchestral elements mixed with modern electronic production, minimal vocals and dramatic progression. Nothing depressing or excessively aggressive."
+  },
+  {
+    "name": "Conflicting musical preferences",
+    "query": "I want fast songs that somehow feel peaceful. Something rhythmically satisfying enough to keep me moving but relaxing enough that I can concentrate on coding. Vocals are fine as long as they aren't distracting."
+  },
+  {
+    "name": "Complex Hinglish with context",
+    "query": "Gym jaa raha hu but typical gym wale gaane nahi chahiye. Aisa kuch jo andar se confidence de, thoda dark aur powerful feel ho, bass achha ho but kaan na phaad de. Rap chalega lekin Punjabi rap nahi, aur phonk bilkul nahi."
+  },
+  {
+    "name": "Nostalgia without sadness",
+    "query": "Give me songs that remind me of summer vacations, old friendships and childhood memories. Prefer songs from 2008–2018, slightly emotional but mostly happy. Avoid romantic breakup music and anything too slow."
+  },
+  {
+    "name": "Playlist progression",
+    "query": "Start with something calm and atmospheric, gradually introduce rhythmic songs, reach maximum energy around the middle, then bring it down with warm nostalgic music. Avoid repeating artists and keep transitions smooth."
+  },
+  {
+    "name": "Ultimate stress test",
+    "query": "Kal exam hai aur tension ho rahi hai. I need something that keeps me focused but doesn't make me sleepy. Start with soft instrumental music, then gradually introduce medium-paced English or Hindi songs with meaningful lyrics. No heartbreak, no phonk, no aggressive rap, no songs by Arijit Singh or The Weeknd, nothing released before 2012, and exclude anything with slowed, reverb, remix or live in its title. Somewhere in the middle add a little motivational energy, but don't turn it into a gym playlist. End with something peaceful and optimistic."
+  }
+]

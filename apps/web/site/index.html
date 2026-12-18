@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f5ec">
+<meta name="description" content="Make a mix from your own list or explore 65 handpicked songs. Try simple English and Hinglish mood filters, then export a CSV.">
+<title>Moodify — Find your groove</title>
+<link rel="icon" href="sleeve.svg">
+<link rel="preload" href="sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=local4">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><i aria-hidden="true"></i>Moodify</a>
+  <nav><button id="help">How it works</button><a href="#benchmarks">Inside Moodify</a><a class="repo" href="https://github.com/aarush-srivastava7812/moodify-web"><svg><use href="#code"/></svg>GitHub ↗</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="copy">
+      <small><svg><use href="#wave"/></svg> <span id="headlineCount">65-song sample</span></small>
+      <h1>Find your <em>groove.</em></h1>
+      <p>Pick a mood and filter songs from our catalog or your own list. Export the matches as a CSV.</p>
+      <div class="actions"><a class="chrome" href="#mixer">Try the mixer <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a></div>
+    </div>
+    <div class="carousel" aria-hidden="true">
+      <div class="rail"></div>
+      <div class="disc"><div>MOODIFY<span>33 ⅓</span></div></div>
+      <div class="stream"></div>
+    </div>
+  </section>
+  <form id="mixer" tabindex="-1">
+    <div class="top"><h2>Pick your <em>sound.</em></h2><button id="surprise" aria-label="Surprise me" type="button"><svg><use href="#shuffle"/></svg><span>Surprise me</span></button></div>
+    <div class="shelves" aria-label="Mood collections"></div>
+    <div class="chips" role="group" aria-label="Mood presets">
+      <button type="button" data-q="Energetic and uplifting"><img src="art/0.jpg" alt=""><span>Energy boost</span></button>
+      <button type="button" data-q="Calm and dreamy"><img src="art/24.jpg" alt=""><span>Slow down</span></button>
+      <button type="button" data-q="Happy and romantic"><img src="art/17.jpg" alt=""><span>In love</span></button>
+      <button type="button" data-q="Dreamy and nostalgic"><img src="art/51.jpg" alt=""><span>After hours</span></button>
+    </div>
+    <div class="tools"><button type="button" id="blend" aria-pressed="false">＋ Blend moods</button><button type="button" id="excludeMenu">Exclude…</button><button type="button" id="ideas">Prompt ideas</button></div>
+    <div class="composer">
+      <div id="engine"></div><label id="aiOption" hidden><input type="checkbox" id="ai"> Use NVIDIA for complex moods · Sends your prompt to NVIDIA</label>
+      <div class="source">
+        <div class="tabs" role="group" aria-label="Song source">
+          <button type="button" hidden id="library" aria-pressed="false">Catalog</button>
+          <button type="button" id="sample" aria-pressed="true"><svg><use href="#stack"/></svg>Sample</button>
+          <button type="button" id="paste" aria-pressed="false"><svg><use href="#clip"/></svg>Paste</button>
+          <button type="button" id="upload" aria-pressed="false"><svg><use href="#up"/></svg>Upload</button>
+        </div>
+        <button type="button" id="view" disabled><img src="sleeve.svg" alt=""><span>Across the dial<span id="count">Loading…</span></span><svg><use href="#next"/></svg></button>
+        <span id="note"></span>
+      </div>
+      <textarea id="songs" hidden aria-label="Songs, one per line" placeholder="One song per line, e.g. Yellow - Coldplay"></textarea>
+      <input hidden id="file" type="file" accept=".txt,.csv,.json">
+      <textarea id="mood" maxlength="1000" required aria-label="Your mood" placeholder="What do you feel like hearing?"></textarea>
+      <div class="top"><button type="button" id="examples"><svg><use href="#infoIcon"/></svg>Try “calm, no rap”</button>
+      <button id="mix" disabled>Find my mix <svg><use href="#wave"/></svg></button></div>
+    </div>
+  </form>
+  <p id="status" role="status"></p>
+  <section id="results" hidden>
+    <div class="stage">
+      <div class="rings" aria-hidden="true"></div>
+      <div class="mixTitle">
+        <div class="meter" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <h2 tabindex="-1" id="heading">Your <em>mix.</em></h2>
+        <span id="total"></span>
+      </div>
+      <div id="orbit" role="group" aria-label="Jump to a track"></div>
+    </div>
+    <div class="top"><button id="edit"><svg><use href="#shuffle"/></svg>Change mood</button><button id="save"><svg><use href="#down"/></svg>Export CSV</button></div>
+    <p id="summary"></p>
+    <details id="missing"><summary></summary><ul></ul></details>
+    <ol></ol>
+  </section>
+  <section id="benchmarks">
+    <small><svg><use href="#wave"/></svg> Project notes</small>
+    <div class="top"><h2>Inside <em>Moodify.</em></h2><a href="https://github.com/aarush-srivastava7812/moodify-web">View repository ↗</a></div>
+    <p>Trace a mix, explore the collection and compare the browser matcher with the private engine.</p>
+    <div class="panel">
+      <div class="labnav" role="group" aria-label="Project views">
+        <button aria-pressed="true" aria-controls="overview">Overview</button>
+        <button aria-pressed="false" aria-controls="pipeline">Architecture</button>
+        <button aria-pressed="false" aria-controls="evaluation">Benchmarks</button>
+      </div>
+      <div id="overview" class="grid">
+        <article class="library"><h3>Indexed recordings</h3><strong id="size"></strong><div id="collage" aria-hidden="true"></div></article>
+        <article><h3>65-song sample</h3><div class="split"><div class="donut" aria-hidden="true"></div><div id="languages"></div></div></article>
+        <article><h3>Hindi recordings</h3><strong>4,274</strong><p>Hindi source labels · 2,257 more IDs have metadata only. Labels can include instrumental scores.</p></article>
+        <article class="bars"><h3>Sample mood distribution</h3><div id="moods"></div><p>A track can have several mood tags.</p></article>
+        <article><h3>Input formats</h3><strong>4</strong><p>Paste text or upload TXT, CSV or JSON. Up to 500 entries.</p></article>
+      </div>
+      <div id="pipeline" hidden class="grid">
+        <article class="trace"><small>Browser demo · 65 songs</small><h3>Follow a request</h3>
+          <div id="queries"><button>Calm, no rap</button><button>Energetic</button><button>Only Hindi</button></div>
+          <div id="flow" aria-live="polite"></div>
+        </article>
+        <article><small>01 / Lookup</small><h3>Match the list</h3><p>Clean up titles, check artist credits and remove duplicates. Unmatched entries stay separate.</p></article>
+        <article><small>02 / Rules</small><h3>Filter the pool</h3><p>Apply title and artist exclusions. For a banned tag, keep only songs confirmed to be free of it.</p></article>
+        <article><small>03 / Ranking</small><h3>Order the mix</h3><p>Count matching tags and break ties by input order. Export to CSV.</p><a href="https://github.com/aarush-srivastava7812/moodify-web/blob/main/site/demo.mjs">Inspect the matching code ↗</a></article>
+        <article class="research"><small>Beyond the demo · Research tools</small><h3>From audio to a playlist</h3><div class="stages"></div><p id="researchText"></p></article>
+      </div>
+      <div id="evaluation" class="grid" hidden>
+        <article class="replay"><small>Catalog · 100,771 tracks</small><h3>English &amp; Hinglish stress test</h3><p id="verdict"></p><div id="runs"></div></article>
+        <article class="wide"><h3>Browser latency <span>ms</span></h3><div id="times"></div><p>100 local runs per case. The 500 rows repeat 65 songs. Includes parsing and ranking, excludes rendering and network time.</p></article>
+        <article><h3>Offline baseline</h3><strong id="complex"></strong><p>The browser-only matcher needed clarification on all ten prompts without NVIDIA.</p><a href="https://github.com/aarush-srivastava7812/moodify-web/blob/main/tests/complex.json">See prompts ↗</a></article>
+        <article><h3>Exclusion checks</h3><strong id="rules"></strong><p>Artist, title, rap and instrumental filters on the sample catalog.</p></article>
+        <article><h3>Precision at 10</h3><strong id="precision"></strong><p>Share of the first ten songs listeners rate as relevant.</p></article>
+        <article class="wide"><h3>Audio models · 11,081 catalog matches</h3><p>108,362 profiles · 20,420 held out by artist name</p><p>Average precision · Rap 59.9% · Rock 52.3% · Electronic 44.0% · Instrumental 22.1%</p><p>Selected predictions help order songs. Hindi tracks currently use descriptors. Unknown restrictions require clarification.</p></article>
+        <article class="wide"><h3>Earlier tag-only baseline</h3><p>Average precision on 12,382 held-out tracks from unseen artists</p><p>Happy 3.65% · Sad 9.35% · Relaxing 11.37% · Party 5.34%</p><p>These scores measure artist tags. Listener ratings are still pending.</p></article>
+        <article><h3>Ranking quality</h3><strong id="ndcg"></strong><p>NDCG@10 measures how high listeners’ preferred tracks rank.</p></article>
+      </div>
+      <div class="labfoot"><span>13 audio profiles · 37,390 dated tracks</span><a href="https://github.com/aarush-srivastava7812/moodify-web/tree/main/report">Technical report ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer><span><svg><use href="#lock"/></svg><span id="mode">Browser demo</span></span><a href="https://github.com/aarush-srivastava7812/moodify-web/issues">Send feedback ↗</a></footer>
+<dialog aria-labelledby="dialogTitle"><div class="top"><h2 id="dialogTitle"></h2><button id="close" aria-label="Close">×</button></div><div id="info"></div></dialog>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="infoIcon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.6"/></symbol>
+<symbol id="question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 4.3 2c-1.3 1-1.8 1.4-1.8 2.4m0 3v.3"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="wave" viewBox="0 0 24 24"><path stroke-width="2.5" d="M2 10v4m5-9v14m5-17v20m5-16v12m5-9v6"/></symbol>
+<symbol id="stack" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5L2 7Zm1 5 9 5 9-5M3 17l9 5 9-5"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><path d="M8 5H5v16h14V5h-3M9 11h6m-6 5h4"/><rect x="8" y="2" width="8" height="5" rx="1"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M4 15v5h16v-5M12 15V3m-5 5 5-5 5 5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M4 17v4h16v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8L20 9h-7z"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3 12C-1 4 9 1 12 7c3-6 13-3 9 5Z"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h3q2 0 4 3l5 7q1 2 3 2h3m-3-3 3 3-3 3M3 18h3q2 0 4-3m4-6q2-3 4-3h3m-3-3 3 3-3 3"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+</defs></svg>
+<script type="module" src="app.js?v=local4"></script>
+</body></html>
