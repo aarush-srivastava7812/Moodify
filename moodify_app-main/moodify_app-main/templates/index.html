@@ -14,7 +14,6 @@
     <link rel="icon" href="{{ url_for('static', filename='favicon.png') }}">
     <title>moodify</title>
 
-    <!-- Link to Spotify's color palette and font -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Circular:wght@700&display=swap">
 
@@ -22,7 +21,7 @@
         body {
             background-color: #121212; /* Darker background color */
             color: #fff; /* White text color */
-            font-family: 'Circular', 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Spotify font */
+            font-family: 'Circular', 'Helvetica Neue', Helvetica, Arial, sans-serif;
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -39,7 +38,7 @@
         }
 
         h1 {
-            color: white; /* Spotify green */
+            color: white;
             font-size: 60px;
             margin-bottom: 10px; /* Adjusted margin for better spacing */
             font-weight: bold;
@@ -72,7 +71,7 @@
             font-size: 18px;
             font-weight: bold;
             transition: background-color 0.3s ease, color 0.3s ease; /* Added color transition */
-            background-color: #1ed760; /* Spotify green */
+            background-color: #1ed760;
             color: #000; /* Black text color */
         }
 
@@ -109,7 +108,7 @@
         }
 
         .download-button {
-            background-color: #1ed760; /* Spotify green */
+            background-color: #1ed760;
             color: #000; /* Black text color */
             border: none;
             padding: 15px 20px;
@@ -147,7 +146,7 @@
         }
 
         a {
-            color: #1db954; /* Spotify green for links */
+            color: #1db954;
             text-decoration: none;
             font-weight: bold;
         }
@@ -167,7 +166,7 @@
         <p id="feeling-text"></p>
         <form method="post" action="{{ url_for('index') }}">
             {{ form.hidden_tag() }}
-            {{ form.csrf_token }}
+
             <div>
                 {% for mood, label in form.mood_options %}
                 <button type="submit" name="selected_mood" value="{{ mood }}" {% if form.selected_mood.data == mood %}class="selected"{% endif %} class="{{ mood }}">{{ label }}</button>
@@ -179,21 +178,22 @@
         <div class="playlist-section">
             <h3>recommended playlist:</h3>
             <ul>
-                {% for track_name, artists, spotify_url, track_uri, explicit in recommended_tracks %}
+                {% for track_name, artists, explicit in recommended_tracks %}
                     <li class="playlist-item">
                         {% if explicit %}
                             <img src="{{ url_for('static', filename='explicit-icon.png') }}" alt="Explicit Icon" class="explicit-icon">
                         {% endif %}
                         <span class="track-info">
-                            {{ track_name }} by {{ artists }} - <a href="{{ spotify_url }}" target="_blank">listen on Spotify</a>
+                            {{ track_name }} by {{ artists }}
                         </span>
                     </li>        
                 {% endfor %}
             </ul>
             <!-- Add the download button -->
             <form method="post" action="{{ url_for('download') }}">
-                <input type="hidden" name="selected_tracks_uris" value="{% for _, _, _, track_uri, _ in recommended_tracks %}{{ track_uri }},{% endfor %}">
-                <button type="submit" class="download-button">download playlist!</button>
+                {{ form.hidden_tag() }}
+                <input type="hidden" name="selected_mood" value="{{ form.selected_mood.data }}">
+                <button type="submit" class="download-button">Download CSV</button>
             </form>
         </div>
         {% endif %}

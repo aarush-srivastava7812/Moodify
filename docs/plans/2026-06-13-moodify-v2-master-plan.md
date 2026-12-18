@@ -204,7 +204,7 @@ Run: `C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe -m pytest
 Expected: FAIL
 
 **Step 3: Write minimal implementation**
-1. Load `tracks_featuresss.csv` (1.2M), `tracks_features.csv` (114k), and `SpotifySongs.csv` (3.7k).
+1. Load `tracks_featuresss.csv` (1.2M), `tracks_features.csv` (114k), and `songs.csv` (3.7k).
 2. Standardize column names (mapping `SongName` -> `track_name`, `name` -> `track_name`, `ArtistName` -> `artists`, etc.).
 3. Convert all artist fields to standard string list or flat string (clean Rage Against The Machine brackets).
 4. Drop rows with null audio features or all-zero audio features.

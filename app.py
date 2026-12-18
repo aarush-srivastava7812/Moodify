@@ -282,7 +282,7 @@ def render_info(message: str):
 # ── Data Loading (cached) ───────────────────────────────────────────────────
 @st.cache_data
 def load_data(filepath: str):
-    """Load the Spotify tracks dataset."""
+    """Load the tracks dataset."""
     if not os.path.exists(filepath):
         st.error(
             f"Data file not found at `{filepath}`. "
@@ -375,19 +375,6 @@ with st.expander("Fine-tune your vibe"):
 
 find_clicked = st.button("Find My Music")
 
-# Helper to render the Spotify Embed player for rich UX
-def render_spotify_player(track_id: str):
-    iframe_html = f"""
-    <iframe src="https://open.spotify.com/embed/track/{track_id}?utm_source=generator&theme=0" 
-        width="100%" 
-        height="80" 
-        frameborder="0" 
-        allowtransparency="true" 
-        allow="encrypted-media; clipboard-write; picture-in-picture" 
-        style="border-radius: 8px; margin-bottom: 8px; border: none;">
-    </iframe>
-    """
-    st.markdown(iframe_html, unsafe_allow_html=True)
 
 # ── Results ──────────────────────────────────────────────────────────────────
 if find_clicked or st.session_state.trigger_search:
@@ -453,17 +440,13 @@ if find_clicked or st.session_state.trigger_search:
             )
 
             for idx, row in enumerate(results.itertuples(), start=1):
-                track_id = getattr(row, "track_id", None)
-                if pd.notna(track_id) and str(track_id).strip() != "" and str(track_id).lower() != "none":
-                    render_spotify_player(track_id)
-                else:
-                    render_track_item(
-                        rank=idx,
-                        track_name=row.track_name,
-                        artist=row.artists,
-                        album=row.album_name,
-                        score=row.similarity_score,
-                    )
+                render_track_item(
+                    rank=idx,
+                    track_name=row.track_name,
+                    artist=row.artists,
+                    album=row.album_name,
+                    score=row.similarity_score,
+                )
 
             with st.expander("Why these songs?"):
                 target_profile = get_mood_vector(mood_input)
@@ -484,6 +467,6 @@ if find_clicked or st.session_state.trigger_search:
 
 # ── Footer ───────────────────────────────────────────────────────────────────
 st.markdown(
-    '<div class="footer">Moodify · Powered by cosine similarity on Spotify audio features · No API calls — 100% local data</div>',
+    '<div class="footer">Moodify · Powered by cosine similarity on audio features · No API calls — 100% local data</div>',
     unsafe_allow_html=True,
 )

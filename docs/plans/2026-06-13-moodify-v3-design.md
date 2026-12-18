@@ -37,7 +37,6 @@ flowchart TB
     end
 
     subgraph "Phase 3 — Premium UX"
-        N["Spotify API (optional)"]
         O["Playlist Export"]
         P["Radar Charts"]
         Q["Not This Vibe Feedback"]
@@ -124,7 +123,7 @@ Investigate and extract from the 3 source CSVs:
 | `genre` | `songs_2000_2020_50k.csv` (likely has Genre column) | Genre filter, genre-based mood override |
 | `release_date` / `year` | `tracks_featuresss.csv` (likely has release_date) | Year/era filter |
 | `duration_ms` | `tracks_featuresss.csv` (likely has duration_ms) | Duration display, filter |
-| `explicit` | `tracks_featuresss.csv` or `SpotifySongs.csv` | Explicit content filter |
+| `explicit` | `tracks_featuresss.csv` or `songs.csv` | Explicit content filter |
 
 **Action**: Read raw CSV headers first, then update `merge_data()` to carry these columns through.
 
@@ -177,13 +176,6 @@ Load at app startup via `st.cache_resource`. Query time drops from ~100ms to ~5m
 ---
 
 ## Phase 3: Premium UX
-
-### 3.1 Optional Spotify API Integration
-
-- Settings panel for Spotify Client ID/Secret
-- When configured: seed top result into `sp.recommendations()` for bonus suggestions
-- Without API: everything works offline as before
-- Use `spotipy` library (already in the global environment)
 
 ### 3.2 Playlist Export
 
@@ -275,7 +267,6 @@ Load at app startup via `st.cache_resource`. Query time drops from ~100ms to ~5m
 | Raw CSVs don't have genre/year columns | Check headers first; if missing, skip those filters gracefully |
 | More moods dilute XGBoost accuracy | Validate accuracy on held-out set before deploying; keep 8-mood model as fallback |
 | FAISS index files too large | Per-mood indices are smaller than one global index; compress with `faiss.write_index` |
-| Spotify API rate limits | Cache responses, graceful fallback to offline mode |
 
 ---
 

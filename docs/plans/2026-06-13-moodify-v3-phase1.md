@@ -640,7 +640,7 @@ git commit -m "feat: wire all Phase 1 features together — V3 Phase 1 complete"
 - [ ] Enable "Surprise Me" → highly diverse, unexpected results
 - [ ] Detected mood badge shows with emoji and confidence
 - [ ] Typewriter animation plays on page load
-- [ ] All existing functionality still works (preset mood chips, Spotify embeds)
+- [ ] All existing functionality still works (preset mood chips, local results)
 
 **Step 3:** Update task tracker
 

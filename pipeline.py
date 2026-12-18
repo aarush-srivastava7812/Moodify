@@ -76,11 +76,11 @@ def clean_artist_string(s):
 def merge_data():
     print("Step 1/4: Merging and cleaning datasets...")
     
-    # 1. Load SpotifySongs.csv
-    print("Loading SpotifySongs.csv...")
-    df_spotify = pd.read_csv(os.path.join('data', 'SpotifySongs.csv'))
+    # 1. Load songs.csv
+    print("Loading songs.csv...")
+    df_songs = pd.read_csv(os.path.join('data', 'songs.csv'))
     # Standardize column mappings
-    spotify_map = {
+    songs_map = {
         'SongName': 'track_name',
         'ArtistName': 'artists',
         'Popularity': 'popularity',
@@ -96,10 +96,10 @@ def merge_data():
         'Valence': 'valence',
         'Tempo': 'tempo'
     }
-    df_spotify = df_spotify.rename(columns=spotify_map)
-    df_spotify = df_spotify[list(spotify_map.values())].copy()
-    df_spotify['album_name'] = 'Unknown'
-    df_spotify['track_id'] = None
+    df_songs = df_songs.rename(columns=songs_map)
+    df_songs = df_songs[list(songs_map.values())].copy()
+    df_songs['album_name'] = 'Unknown'
+    df_songs['track_id'] = None
     
     # 2. Load tracks_features.csv
     print("Loading tracks_features.csv...")
@@ -123,7 +123,7 @@ def merge_data():
     
     # 4. Concatenate all datasets
     print("Merging dataframes...")
-    df_master = pd.concat([df_spotify, df_features, df_large], ignore_index=True)
+    df_master = pd.concat([df_songs, df_features, df_large], ignore_index=True)
     
     # 5. Data cleaning
     print("Cleaning columns and dropping null values...")

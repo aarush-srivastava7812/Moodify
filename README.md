@@ -1,7 +1,7 @@
 # Moodify 🎵
 
 ## What it does
-Moodify is a local, content-based music recommendation engine that takes a text-based mood description and suggests matching songs from a local Spotify dataset. It bypasses the need for external APIs by processing and searching through pre-computed audio features to find tracks that mathematically align with your emotional state.
+Moodify is a local, content-based music recommendation engine that takes a text-based mood description and suggests matching songs from a local dataset. It bypasses the need for external APIs by processing and searching through pre-computed audio features to find tracks that mathematically align with your emotional state.
 
 ## How it works
 The system relies on a predefined dictionary mapping specific mood keywords to a target vector of audio features: valence (positivity), energy, danceability, and tempo. When a user provides input, the system scans for mood keywords; if multiple are found, it averages their target vectors to create a composite profile.
@@ -16,7 +16,7 @@ pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-*Note: Make sure the Spotify dataset `tracks_features.csv` is placed inside the `data/` directory before running the app.*
+*Note: Make sure the dataset `tracks_features.csv` is placed inside the `data/` directory before running the app.*
 
 ## Example inputs and what to expect
 - **"I'm feeling happy and energetic!"**: The app will average the high-valence/high-energy profiles for both "happy" and "energetic", returning upbeat, fast-tempo pop or dance tracks.
@@ -25,6 +25,5 @@ python -m streamlit run app.py
 - **"A bit sad but also energetic"**: Will return a mixed vector. If the dataset doesn't have tracks matching this specific contradiction well, the app might throw a "Low confidence match" warning but still show the closest tracks mathematically available.
 
 ## What I'd add next
-- **Spotify API integration**: Replacing the static local CSV with real-time Spotify API calls to retrieve user playlists and dynamically fetch features for the latest tracks.
 - **Sentiment analysis model**: Swapping the hardcoded keyword-matching dictionary for a lightweight NLP model (like a HuggingFace pipeline) to infer target feature vectors directly from complex, nuanced sentences.
 - **User feedback loop**: Adding "Thumbs up/down" buttons to recommendations to log user preferences and incrementally adjust the base mood vectors over time based on actual listener behavior.

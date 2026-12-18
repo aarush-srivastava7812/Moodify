@@ -1,13 +1,5 @@
-import spotipy
-from spotipy.oauth2 import SpotifyClientCredentials
 import pandas as pd
 import numpy
-
-# Set up Spotify API credentials
-client_id = 'your-client-id'
-client_secret = 'your-client-secret'
-
-sp = spotipy.Spotify(auth_manager=SpotifyClientCredentials(client_id=client_id, client_secret=client_secret))
 
 train_data = pd.read_csv('/Users/hemmanuel/Downloads/training_data(2).csv')
 test_data = pd.read_csv('/Users/hemmanuel/Downloads/data 2.csv')
