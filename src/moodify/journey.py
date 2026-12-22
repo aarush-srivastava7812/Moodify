@@ -52,7 +52,10 @@ def structure(x):
         typical = float(np.median(sim))
         cutoff = typical + max(0.005, 0.45 * (1 - typical))
         for i in range(len(f) - 2 * width + 1):
-            if np.mean(levels[i : i + width]) < -60:
+            if (
+                np.mean(levels[i : i + width]) < -60
+                or np.linalg.norm(np.std(f[i : i + width], axis=0)) < 0.025
+            ):
                 continue
             scores = np.mean(
                 [
