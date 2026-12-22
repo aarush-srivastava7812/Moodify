@@ -12,9 +12,10 @@ import pyloudnorm as pyln
 import soundfile as sf
 from scipy.signal import resample_poly
 
-from . import dsp, models
+from . import dsp, models, evidence
+from .schema import Report
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 LIMIT = 128 * 1024**2
 CACHE = Path(".cache/moodify")
 
@@ -33,7 +34,11 @@ def decode(raw):
                 raise InvalidAudio("Use 1–600 seconds, up to 30 million frames.")
             audio = f.read(f.frames, dtype="float32", always_2d=True)
             if (
-                len(audio) != f.frames
+                len(audio) < rate
+                or (
+                    len(audio) != f.frames
+                    and not (f.format == "MP3" and abs(len(audio) - f.frames) <= 3456)
+                )
                 or not np.isfinite(audio).all()
                 or abs(audio).max() > 32
             ):
@@ -64,21 +69,41 @@ def levels(audio, rate):
     )
 
 
-def analyze(raw, *, cache=CACHE, model_dir=None, checkpoint=None, progress=lambda stage, fraction: None):
+def analyze(
+    raw,
+    *,
+    cache=CACHE,
+    model_dir=None,
+    checkpoint=None,
+    quick=False,
+    progress=lambda stage, fraction: None,
+):
     """Return (JSON-compatible report, artifact directory, cache hit)."""
     if not raw or len(raw) > LIMIT:
         raise InvalidAudio("Expected 1 byte to 128 MiB.")
     progress("fingerprint", 0)
     digest = hashlib.sha256(raw).hexdigest()
+    if quick:
+        checkpoint = model_dir = None
     weights = models.identity(Path(model_dir)) if model_dir else None
     from . import isolation
+
     model_hash = isolation.identify(checkpoint) if checkpoint else None
-    key = hashlib.sha256(json.dumps([VERSION, digest, weights, model_hash]).encode()).hexdigest()
+    key = hashlib.sha256(
+        json.dumps(
+            ["quick-" + VERSION if quick else VERSION, digest, weights, model_hash]
+        ).encode()
+    ).hexdigest()
     target = Path(cache) / key
     report = target / "analysis.json"
-    if report.exists():
-        progress("cached", 1)
-        return json.loads(report.read_text()), target, True
+    if target.exists():
+        saved = cached_report(target)
+        if saved is not None and bool(saved["stems"]) != quick:
+            progress("cached", 1)
+            return saved, target, True
+        from uuid import uuid4
+
+        target.rename(target.with_name(key + ".incomplete-" + uuid4().hex))
     progress("decode", 0)
     audio, rate, fmt = decode(raw)
     result = dict(
@@ -91,7 +116,7 @@ def analyze(raw, *, cache=CACHE, model_dir=None, checkpoint=None, progress=lambd
         format=fmt,
         duration_s=len(audio) / rate,
         model_hashes=weights,
-        stems=["harmonic.wav", "percussive.wav"],
+        stems=[] if quick else ["harmonic.wav", "percussive.wav"],
         measurements=levels(audio, rate),
         evidence=dict(
             spectrum="100 ms bins, peak Hann magnitude dB, 16 kHz mono",
@@ -131,11 +156,25 @@ def analyze(raw, *, cache=CACHE, model_dir=None, checkpoint=None, progress=lambd
     with TemporaryDirectory(dir=target.parent) as tmp:
         folder = Path(tmp) / "output"
         folder.mkdir()
-        dsp.separate(audio, rate, folder, progress)
+        if quick:
+            result["unavailable"] = "Quick analysis skips stems and specialist models"
+            result["evidence"].pop("stems")
+            result["evidence"].pop("presence")
+        else:
+            dsp.separate(audio, rate, folder, progress)
         if checkpoint:
-            names = isolation.isolate(audio, rate, folder, Path(checkpoint), progress, model_hash)
+            names = isolation.isolate(
+                audio, rate, folder, Path(checkpoint), progress, model_hash
+            )
             result["stems"].extend(names)
-            result["isolation"] = {"model":"htdemucs_6s" if model_hash == isolation.SIX else "htdemucs", "sha256":model_hash, "groups":[names,result["stems"][:2]]}
+            result["isolation"] = {
+                "model": "htdemucs_6s" if model_hash == isolation.SIX else "htdemucs",
+                "sha256": model_hash,
+                "groups": [names, result["stems"][:2]],
+            }
+        progress("evidence", 0)
+        evidence.summarize(folder, result)
+        Report.model_validate(result)
         (folder / report.name).write_text(json.dumps(result, allow_nan=False))
         try:
             folder.rename(target)
@@ -144,3 +183,30 @@ def analyze(raw, *, cache=CACHE, model_dir=None, checkpoint=None, progress=lambd
                 raise
     progress("complete", 1)
     return result, target, False
+
+
+def cached_report(folder):
+    """Return only complete, aligned exports, including for the ready-to-play list."""
+    from .isolation import FILES, EXTRA
+
+    try:
+        saved = json.loads((folder / "analysis.json").read_text())
+        Report.model_validate(saved)
+        if saved["id"] != folder.name or saved["engine_version"] != VERSION:
+            return None
+        valid = {"harmonic.wav", "percussive.wav", *FILES, *EXTRA}
+        if set(saved["stems"]) != set(saved["parts"]):
+            return None
+        for name in saved["stems"]:
+            if name not in valid:
+                return None
+            info = sf.info(folder / name)
+            if (
+                info.frames != round(saved["duration_s"] * saved["sample_rate_hz"])
+                or info.samplerate != saved["sample_rate_hz"]
+                or info.channels != saved["channels"]
+            ):
+                return None
+        return saved
+    except (ValueError, KeyError, RuntimeError, OSError, TypeError, OverflowError):
+        return None

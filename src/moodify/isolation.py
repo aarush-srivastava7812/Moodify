@@ -42,6 +42,13 @@ def isolate(audio, rate, folder, checkpoint, progress, digest):
     mix = torch.from_numpy(x.T).expand(2,-1).contiguous()
     mean, scale = mix.mean(), mix.std().clamp_min(1e-8)
     progress("isolation", 0)
+    windows = max(1, int(np.ceil(mix.shape[-1]/int(model.segment*model.samplerate*.75))))
+    completed = 0
+    def advance(*_):
+        nonlocal completed
+        completed += 1
+        progress("isolation", min(.85, .85*completed/windows))
+    model.register_forward_hook(advance)
     with torch.inference_mode():
         stems = apply_model(model, ((mix-mean)/scale)[None], shifts=0, overlap=.25, device="cpu")[0]
     for i, name in enumerate(names):
@@ -52,6 +59,6 @@ def isolate(audio, rate, folder, checkpoint, progress, digest):
         if not np.isfinite(y).all():
             raise ValueError("Nonfinite stem")
         sf.write(folder/name, y, rate, subtype="FLOAT")
-        progress("isolation", (i+1)/len(names))
+        progress("isolation", .85+.15*(i+1)/len(names))
     return names
 
