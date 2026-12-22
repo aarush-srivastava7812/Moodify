@@ -1,0 +1,857 @@
+[
+  {
+    "id": "9ba958b32873a44b04a5ab2d56832239a89cdd9fd3732328214a8badb8c604ca",
+    "family": "72",
+    "artists": [
+      "generator-0"
+    ],
+    "bpm": 72,
+    "split": "train"
+  },
+  {
+    "id": "d07476789544dc5d3e1286e9aef10823c31f795ef9cd110463584fa4a415d8f1",
+    "family": "73",
+    "artists": [
+      "generator-1"
+    ],
+    "bpm": 73,
+    "split": "train"
+  },
+  {
+    "id": "fcdc2a4cad0e339850dcb129ed6266ba866f0ffc545abc651d9e1a80ab6b8899",
+    "family": "74",
+    "artists": [
+      "generator-2"
+    ],
+    "bpm": 74,
+    "split": "train"
+  },
+  {
+    "id": "0bb4ade61b23130a5effa9f5fcb70f902abbc18128bdb971531e67a0861d2cad",
+    "family": "75",
+    "artists": [
+      "generator-3"
+    ],
+    "bpm": 75,
+    "split": "train"
+  },
+  {
+    "id": "535a1b0aa4b34db8978c75f509626d76ca9399a86c69969c8385bf1228fb623c",
+    "family": "76",
+    "artists": [
+      "generator-4"
+    ],
+    "bpm": 76,
+    "split": "train"
+  },
+  {
+    "id": "44a36ae16c62296c5be8807edc7d8ef371af7cf1db9ee5069ac8f2953741a084",
+    "family": "77",
+    "artists": [
+      "generator-5"
+    ],
+    "bpm": 77,
+    "split": "train"
+  },
+  {
+    "id": "8d3b6bd5c06ee8ee5d11a76aaeea8271478ec45be7323f571bc70d070bcfa2d0",
+    "family": "78",
+    "artists": [
+      "generator-6"
+    ],
+    "bpm": 78,
+    "split": "train"
+  },
+  {
+    "id": "0cb368df5788f5a6b9eec685baa6c1836a291391cee04f2cf23ee32c31b51082",
+    "family": "79",
+    "artists": [
+      "generator-7"
+    ],
+    "bpm": 79,
+    "split": "train"
+  },
+  {
+    "id": "ab8072bdbdd8ef801b6d2e490385fca66b96e7551eed0f728196adbb4ed6e39f",
+    "family": "80",
+    "artists": [
+      "generator-8"
+    ],
+    "bpm": 80,
+    "split": "train"
+  },
+  {
+    "id": "18f3113cc850233858cdc42d5dfea27d5b818eea459333da47824a6676b1d5b0",
+    "family": "81",
+    "artists": [
+      "generator-9"
+    ],
+    "bpm": 81,
+    "split": "train"
+  },
+  {
+    "id": "596aea46ce539ba81a854626a40ef94991fe3e66bb7f1508e8dcfcdbe3436edc",
+    "family": "82",
+    "artists": [
+      "generator-10"
+    ],
+    "bpm": 82,
+    "split": "test"
+  },
+  {
+    "id": "8d8233d812729a27410022b80d57064691b56540c4914c2b47a8719a905cd273",
+    "family": "83",
+    "artists": [
+      "generator-11"
+    ],
+    "bpm": 83,
+    "split": "test"
+  },
+  {
+    "id": "df89c08787f18d4152f53a2ab1b8611031c549713d194f2d52e57a9f17df19ac",
+    "family": "84",
+    "artists": [
+      "generator-12"
+    ],
+    "bpm": 84,
+    "split": "validation"
+  },
+  {
+    "id": "bdf87b4e0ea2c31ecacdf3966b68bdd2a103d70fc9b86e8d5cd9274265f1cee5",
+    "family": "85",
+    "artists": [
+      "generator-13"
+    ],
+    "bpm": 85,
+    "split": "train"
+  },
+  {
+    "id": "6576150d2d3fcc814fe8364be42d50506cf1d7f7e916fc5663cec45f2c0218a3",
+    "family": "86",
+    "artists": [
+      "generator-14"
+    ],
+    "bpm": 86,
+    "split": "train"
+  },
+  {
+    "id": "8d2d105093e6dd5a98494502ece98b9772cd2f09eab17d931f9891cacdd8d505",
+    "family": "87",
+    "artists": [
+      "generator-15"
+    ],
+    "bpm": 87,
+    "split": "train"
+  },
+  {
+    "id": "0be9f9a03392dcb9a1b878e37b1e8e7bf14939c95a028f644782ceae9bdfa047",
+    "family": "88",
+    "artists": [
+      "generator-16"
+    ],
+    "bpm": 88,
+    "split": "train"
+  },
+  {
+    "id": "fb5db3d276d3d82b63c3c6e11a6acd104b5a7a7c8e2853f49a091b2dcab1607a",
+    "family": "89",
+    "artists": [
+      "generator-17"
+    ],
+    "bpm": 89,
+    "split": "test"
+  },
+  {
+    "id": "f9ab47b2c59cf20f19dabb5f5d0b35a4019d44530afdf48de9edeb472d216fe4",
+    "family": "90",
+    "artists": [
+      "generator-18"
+    ],
+    "bpm": 90,
+    "split": "train"
+  },
+  {
+    "id": "4ce28ca30932f43c1b4443009bb16a807d1c3c6d1a480610f06fd06da184166b",
+    "family": "91",
+    "artists": [
+      "generator-19"
+    ],
+    "bpm": 91,
+    "split": "train"
+  },
+  {
+    "id": "44c8fb659124066547e565dd686d21b64636b3d701aff78cb8b7b3330bc4ff6b",
+    "family": "92",
+    "artists": [
+      "generator-20"
+    ],
+    "bpm": 92,
+    "split": "train"
+  },
+  {
+    "id": "e77d2563c8b3aae5f78f014f201da282d3077c5c3ff881d13dded8e6400a511b",
+    "family": "93",
+    "artists": [
+      "generator-21"
+    ],
+    "bpm": 93,
+    "split": "validation"
+  },
+  {
+    "id": "7bc9b3eae10e4474a96c4a85af1ea5a6c79f7886b4301ea1d0d79010510f3e64",
+    "family": "94",
+    "artists": [
+      "generator-22"
+    ],
+    "bpm": 94,
+    "split": "validation"
+  },
+  {
+    "id": "42e22e80d618a5e1803f113ad09f8f86e3e50a5721a319dea5f027a522f83015",
+    "family": "95",
+    "artists": [
+      "generator-23"
+    ],
+    "bpm": 95,
+    "split": "train"
+  },
+  {
+    "id": "4e274aef58fbb5a2c9ed7adeda8e4e18d0f41e491954bb5918fd0eabf09f2a53",
+    "family": "96",
+    "artists": [
+      "generator-24"
+    ],
+    "bpm": 96,
+    "split": "validation"
+  },
+  {
+    "id": "40476a8c5165c8d02db5e74cf68d53ac41786e179ef2aafc3a7f29410ad51a9d",
+    "family": "97",
+    "artists": [
+      "generator-25"
+    ],
+    "bpm": 97,
+    "split": "train"
+  },
+  {
+    "id": "a56215da5fce1d0134d429e63bbdb9daf7f570984331ae8194763ad693ef6511",
+    "family": "98",
+    "artists": [
+      "generator-26"
+    ],
+    "bpm": 98,
+    "split": "train"
+  },
+  {
+    "id": "593dc5932d088874014aa084d72e66a94d9e8c90b6744df94a9906f8ccd894a5",
+    "family": "99",
+    "artists": [
+      "generator-27"
+    ],
+    "bpm": 99,
+    "split": "train"
+  },
+  {
+    "id": "4e1afd6750cd159e2e661778d83f5ce31d02e5b7ff55260d0112c766faca7998",
+    "family": "100",
+    "artists": [
+      "generator-28"
+    ],
+    "bpm": 100,
+    "split": "train"
+  },
+  {
+    "id": "d84509707ebdb17b0619770730c7027539f7c6272bb393b8af161f365cb59e9c",
+    "family": "101",
+    "artists": [
+      "generator-29"
+    ],
+    "bpm": 101,
+    "split": "train"
+  },
+  {
+    "id": "4ae369d175a57f0e2ab3a664ae4d254814fea7ef2bca576a4a2840ad68d120c8",
+    "family": "102",
+    "artists": [
+      "generator-30"
+    ],
+    "bpm": 102,
+    "split": "train"
+  },
+  {
+    "id": "b1ebeef1fa9cab253fd129b0f5c668854bfc20a9ed4a6e3043230776a37eeed1",
+    "family": "103",
+    "artists": [
+      "generator-31"
+    ],
+    "bpm": 103,
+    "split": "validation"
+  },
+  {
+    "id": "b95ecb9d09c6f7a5d0645725facd161247f01d686fa9793e09de8cbde26ab063",
+    "family": "104",
+    "artists": [
+      "generator-32"
+    ],
+    "bpm": 104,
+    "split": "train"
+  },
+  {
+    "id": "41dfec019ed942b032267a87c37421a68fef38ab78e52c6283ca12c620e3c710",
+    "family": "105",
+    "artists": [
+      "generator-33"
+    ],
+    "bpm": 105,
+    "split": "train"
+  },
+  {
+    "id": "6286d53e5af037ebd65597c7f36c6cac8a2ceb36fbe74901b174c71947ba65c2",
+    "family": "106",
+    "artists": [
+      "generator-34"
+    ],
+    "bpm": 106,
+    "split": "train"
+  },
+  {
+    "id": "39bf839fe7f7bee35d4d91f303952545543581de89cd0100904f1a95b950b348",
+    "family": "107",
+    "artists": [
+      "generator-35"
+    ],
+    "bpm": 107,
+    "split": "train"
+  },
+  {
+    "id": "543d3ddac37b474cbc5b76159230df605bac84b0a5504c44693ecc983dfb0633",
+    "family": "108",
+    "artists": [
+      "generator-36"
+    ],
+    "bpm": 108,
+    "split": "train"
+  },
+  {
+    "id": "ac203c266727f1aa1ce241e8442dbde89d4a00de19ae725767f2b553ffb08ba5",
+    "family": "109",
+    "artists": [
+      "generator-37"
+    ],
+    "bpm": 109,
+    "split": "train"
+  },
+  {
+    "id": "8f9a007a9bc00717297b413fe1b46513964d1fcdcb693d0ae8fb3bec25169c31",
+    "family": "110",
+    "artists": [
+      "generator-38"
+    ],
+    "bpm": 110,
+    "split": "train"
+  },
+  {
+    "id": "0203f134809bf809ab73e86c5a3e8d7c64e23540dda784f41b4ecc6fb7e2bb04",
+    "family": "111",
+    "artists": [
+      "generator-39"
+    ],
+    "bpm": 111,
+    "split": "train"
+  },
+  {
+    "id": "c3f928bd556969ee5ca68090127adfb542937ac51a8740fd3c4e3774d8c24eb8",
+    "family": "112",
+    "artists": [
+      "generator-40"
+    ],
+    "bpm": 112,
+    "split": "test"
+  },
+  {
+    "id": "a96aad24750c78ebaf54e47610017227666700635d3acefd89c76552085992a4",
+    "family": "113",
+    "artists": [
+      "generator-41"
+    ],
+    "bpm": 113,
+    "split": "train"
+  },
+  {
+    "id": "16d29b7479d740f3d5bd5d9aa0d7d1d10cc2457e853081d54e74e5f99d59ef51",
+    "family": "114",
+    "artists": [
+      "generator-42"
+    ],
+    "bpm": 114,
+    "split": "train"
+  },
+  {
+    "id": "9f1536c160a030ac807737bfbd872eb46ae6bf74a0da63d6781730cfbaee6c5b",
+    "family": "115",
+    "artists": [
+      "generator-43"
+    ],
+    "bpm": 115,
+    "split": "test"
+  },
+  {
+    "id": "82c2c178ee6deb54ecb6567ef313704e235071ed1d334f28cbc5c8fde13aa796",
+    "family": "116",
+    "artists": [
+      "generator-44"
+    ],
+    "bpm": 116,
+    "split": "train"
+  },
+  {
+    "id": "df492d56be41f99a5412f6a0b9f88bbba3722ee0f183f5add76e03e061ffec46",
+    "family": "117",
+    "artists": [
+      "generator-45"
+    ],
+    "bpm": 117,
+    "split": "train"
+  },
+  {
+    "id": "5023ef0c4a66ea038e5c5c26de319562d1395d9c815e13e841b94a1c26cdc43a",
+    "family": "118",
+    "artists": [
+      "generator-46"
+    ],
+    "bpm": 118,
+    "split": "train"
+  },
+  {
+    "id": "b9c47491288b94700b75aacee566eb25bdcf6107cbbe70b72706fc548aedc111",
+    "family": "119",
+    "artists": [
+      "generator-47"
+    ],
+    "bpm": 119,
+    "split": "train"
+  },
+  {
+    "id": "6b134dba3e9e01a43cd0795548a23754469e4b8f41939b55e6a3f9f91d8c7d8a",
+    "family": "120",
+    "artists": [
+      "generator-48"
+    ],
+    "bpm": 120,
+    "split": "train"
+  },
+  {
+    "id": "709e4313a520698337aa14057e2c68a884826dbe98b6e7917429130340d5142d",
+    "family": "121",
+    "artists": [
+      "generator-49"
+    ],
+    "bpm": 121,
+    "split": "train"
+  },
+  {
+    "id": "4a0986264415cdca1e0b6ff937c2ea76db063ffe93c09f0d70df915e8b7d9c78",
+    "family": "122",
+    "artists": [
+      "generator-50"
+    ],
+    "bpm": 122,
+    "split": "test"
+  },
+  {
+    "id": "dffc3fe36d3d2d223c817f86b0893bd0d547b51de5cc2d188561eadb84e2c821",
+    "family": "123",
+    "artists": [
+      "generator-51"
+    ],
+    "bpm": 123,
+    "split": "train"
+  },
+  {
+    "id": "0db5b36ce451f8eee01c10642e5e06d1b2c9ece6da66f6677955dfbc0f18be79",
+    "family": "124",
+    "artists": [
+      "generator-52"
+    ],
+    "bpm": 124,
+    "split": "train"
+  },
+  {
+    "id": "4ac6e0cf9863dda2ec1cb5ab48657cbc34d009ad5adc0c80ca59954e516809dd",
+    "family": "125",
+    "artists": [
+      "generator-53"
+    ],
+    "bpm": 125,
+    "split": "train"
+  },
+  {
+    "id": "515e3f483a8dc293bed0866be9efdfbc1a955f654bee7f7f4de4c21833d302aa",
+    "family": "126",
+    "artists": [
+      "generator-54"
+    ],
+    "bpm": 126,
+    "split": "train"
+  },
+  {
+    "id": "751627c047ee5d833a728294c4371d3826d11c3eac0879f0b77989c621e42e73",
+    "family": "127",
+    "artists": [
+      "generator-55"
+    ],
+    "bpm": 127,
+    "split": "train"
+  },
+  {
+    "id": "10b2c9a55284c3561fd673324c5538ad985189fb803cc1725f0938cbc547e075",
+    "family": "128",
+    "artists": [
+      "generator-56"
+    ],
+    "bpm": 128,
+    "split": "train"
+  },
+  {
+    "id": "ff8a03a866f82ee802b76143392cb1a69c6bb8e8100ef66f03a6599d0b147c50",
+    "family": "129",
+    "artists": [
+      "generator-57"
+    ],
+    "bpm": 129,
+    "split": "train"
+  },
+  {
+    "id": "895d28107f6d25f5b29143e256fa4697f54e719e3f0bd78f9a90393b2c98c5b1",
+    "family": "130",
+    "artists": [
+      "generator-58"
+    ],
+    "bpm": 130,
+    "split": "train"
+  },
+  {
+    "id": "f11e010e65a85b2137602ec12176f4cd3fb21b2dc104e3f3ed07f9f8c7b95f88",
+    "family": "131",
+    "artists": [
+      "generator-59"
+    ],
+    "bpm": 131,
+    "split": "train"
+  },
+  {
+    "id": "abec138f3caba61350715699abc3610869167e8088228c8bcb773d129ce8e9df",
+    "family": "132",
+    "artists": [
+      "generator-60"
+    ],
+    "bpm": 132,
+    "split": "train"
+  },
+  {
+    "id": "0af2de149efb76805ead9bc8e76226c99d9297df1a603700f1686e07f1fb35f0",
+    "family": "133",
+    "artists": [
+      "generator-61"
+    ],
+    "bpm": 133,
+    "split": "train"
+  },
+  {
+    "id": "f6610c876e3017be271642f339bc2def52f9e6fe538a6186db7611217f929c1b",
+    "family": "134",
+    "artists": [
+      "generator-62"
+    ],
+    "bpm": 134,
+    "split": "test"
+  },
+  {
+    "id": "89979a617632de1708486aba8f24098022717f672c0ad135665b1bf78729a3cb",
+    "family": "135",
+    "artists": [
+      "generator-63"
+    ],
+    "bpm": 135,
+    "split": "train"
+  },
+  {
+    "id": "c3e11217f2012c6a1a2efd047657fb8702bc6c84ccf626ffe3bc3a633da38e08",
+    "family": "136",
+    "artists": [
+      "generator-64"
+    ],
+    "bpm": 136,
+    "split": "train"
+  },
+  {
+    "id": "89338a3fdc6722f5185ea3cd82615c22fccfbee800ca59869a6165179f248d03",
+    "family": "137",
+    "artists": [
+      "generator-65"
+    ],
+    "bpm": 137,
+    "split": "train"
+  },
+  {
+    "id": "714c637c70f4193e72369b68869ee6cb1ff8c9d8bbfa33c86c86bdc508ce5853",
+    "family": "138",
+    "artists": [
+      "generator-66"
+    ],
+    "bpm": 138,
+    "split": "train"
+  },
+  {
+    "id": "efcce8802b148d074d971f742dfc4ac97cdd0bdddd93cf062e66810bb06e09bd",
+    "family": "139",
+    "artists": [
+      "generator-67"
+    ],
+    "bpm": 139,
+    "split": "train"
+  },
+  {
+    "id": "57ea566e90ac8d2405e580aee071f4d9e27c3e0fc293b3f78c67bbc48a947a93",
+    "family": "140",
+    "artists": [
+      "generator-68"
+    ],
+    "bpm": 140,
+    "split": "validation"
+  },
+  {
+    "id": "7bc05da568546af478f9932fe67cf193af002a74e56a97e0095c10df9225bcb4",
+    "family": "141",
+    "artists": [
+      "generator-69"
+    ],
+    "bpm": 141,
+    "split": "train"
+  },
+  {
+    "id": "a183a068226e6a263328a6bf8003ad46890d0366da9f6f970e70bc3bda78cb7a",
+    "family": "142",
+    "artists": [
+      "generator-70"
+    ],
+    "bpm": 142,
+    "split": "train"
+  },
+  {
+    "id": "fbd5209c741b6d503f7cd54cf29f50995c95f5ff43b754a941021c94f5d2ed1b",
+    "family": "143",
+    "artists": [
+      "generator-71"
+    ],
+    "bpm": 143,
+    "split": "train"
+  },
+  {
+    "id": "844baed321ba8e2ddf1a6e301970fe4e746dce23deb2fc108453375821c41157",
+    "family": "144",
+    "artists": [
+      "generator-72"
+    ],
+    "bpm": 144,
+    "split": "train"
+  },
+  {
+    "id": "5a9b45ef553850c516c2b8e61f96ba7a00ab05147ea7abce514b4cfa2206e734",
+    "family": "145",
+    "artists": [
+      "generator-73"
+    ],
+    "bpm": 145,
+    "split": "train"
+  },
+  {
+    "id": "35267cb0ccec4bc41f679c6aab49992ed7f8cb60f1c7a25fd429c890367a495a",
+    "family": "146",
+    "artists": [
+      "generator-74"
+    ],
+    "bpm": 146,
+    "split": "train"
+  },
+  {
+    "id": "a162791e905eb9e40ff4bb0b75654afacd0c1474e1b84d46d9194a8b1d201a0b",
+    "family": "147",
+    "artists": [
+      "generator-75"
+    ],
+    "bpm": 147,
+    "split": "train"
+  },
+  {
+    "id": "af050508a653eac2ecab8318788bbb13db5fb5d43868146843e991ff0962db74",
+    "family": "148",
+    "artists": [
+      "generator-76"
+    ],
+    "bpm": 148,
+    "split": "train"
+  },
+  {
+    "id": "0dc252ed9c47992a7da8631fbac73e152ab66ea2e97bd1d95eb530a645a437e3",
+    "family": "149",
+    "artists": [
+      "generator-77"
+    ],
+    "bpm": 149,
+    "split": "train"
+  },
+  {
+    "id": "73d6f4d81c2c27619546fc08559c9d69dedce4deb88cd2c653247649af8f5355",
+    "family": "150",
+    "artists": [
+      "generator-78"
+    ],
+    "bpm": 150,
+    "split": "train"
+  },
+  {
+    "id": "5461d7840d81d2185bfa0ad926b5f9e7c04d3cae8d49bc28ba8c306b817ed6e2",
+    "family": "151",
+    "artists": [
+      "generator-79"
+    ],
+    "bpm": 151,
+    "split": "train"
+  },
+  {
+    "id": "7d23441e2d3dd32c8c19d21bd8ab403e95f022780aa13c96318f26050cc0faee",
+    "family": "152",
+    "artists": [
+      "generator-80"
+    ],
+    "bpm": 152,
+    "split": "train"
+  },
+  {
+    "id": "5d0afa406b81bc4ed9807f57b26148109a69cc998cceafada2c944e46a027ac8",
+    "family": "153",
+    "artists": [
+      "generator-81"
+    ],
+    "bpm": 153,
+    "split": "test"
+  },
+  {
+    "id": "a16f98dec848d8b479445ad8a34c83ab6aa5ad54f3e2e68b84efa21454b77837",
+    "family": "154",
+    "artists": [
+      "generator-82"
+    ],
+    "bpm": 154,
+    "split": "test"
+  },
+  {
+    "id": "00b26244473498ab673a610a3b200fd9f46287f70365028329e0abd34c1e493e",
+    "family": "155",
+    "artists": [
+      "generator-83"
+    ],
+    "bpm": 155,
+    "split": "train"
+  },
+  {
+    "id": "d377c49fa68d2e2ad685ba9a224cf868f08912cd7b008c44accb4a36eed842ac",
+    "family": "156",
+    "artists": [
+      "generator-84"
+    ],
+    "bpm": 156,
+    "split": "validation"
+  },
+  {
+    "id": "56f08fe2b61ab014cef28c2c3ddce6ebecba336c55d3b9b879655ed852d6a19b",
+    "family": "157",
+    "artists": [
+      "generator-85"
+    ],
+    "bpm": 157,
+    "split": "test"
+  },
+  {
+    "id": "00b9ab4a6f05fc3c071f83fceedcb38f83f1a43b517ca64c8217a0ae71c8baa7",
+    "family": "158",
+    "artists": [
+      "generator-86"
+    ],
+    "bpm": 158,
+    "split": "train"
+  },
+  {
+    "id": "a9e20780242f0bfb6aefe16912d20624c7d8e720c00773cb369d9ffc2242d887",
+    "family": "159",
+    "artists": [
+      "generator-87"
+    ],
+    "bpm": 159,
+    "split": "train"
+  },
+  {
+    "id": "973a6b590a12b2b29a0fd6cea805a46dfd470df661815fee49a2eb8f7618bb9f",
+    "family": "160",
+    "artists": [
+      "generator-88"
+    ],
+    "bpm": 160,
+    "split": "train"
+  },
+  {
+    "id": "3c441275d01fb5ea722dbedbc1102e61168c50704ed7fa4e55a74bbe07a704a8",
+    "family": "161",
+    "artists": [
+      "generator-89"
+    ],
+    "bpm": 161,
+    "split": "train"
+  },
+  {
+    "id": "168a3b9bcf98fc9015aed6897d3e538684f3b44aad9f24339eb7970769d4bb66",
+    "family": "162",
+    "artists": [
+      "generator-90"
+    ],
+    "bpm": 162,
+    "split": "train"
+  },
+  {
+    "id": "1e3812a82436a2bd54ea855e86839a90ccb155b2f38517d42a0e061adbe1da0c",
+    "family": "163",
+    "artists": [
+      "generator-91"
+    ],
+    "bpm": 163,
+    "split": "train"
+  },
+  {
+    "id": "75e1cf0bc6f26fd96dd725a0af57cb76b0a831cd87fc37f7dde31b1b0abb85b0",
+    "family": "164",
+    "artists": [
+      "generator-92"
+    ],
+    "bpm": 164,
+    "split": "train"
+  },
+  {
+    "id": "f5fcbee3d96f8d6d71171861400723581a5f2c10e771cbb86a796bb9434992aa",
+    "family": "165",
+    "artists": [
+      "generator-93"
+    ],
+    "bpm": 165,
+    "split": "test"
+  },
+  {
+    "id": "0d441b62c70f7c2dac14d88954e1deedd2b40412e2d2ff7ec4c4ca757b7f2e1c",
+    "family": "166",
+    "artists": [
+      "generator-94"
+    ],
+    "bpm": 166,
+    "split": "train"
+  }
+]
