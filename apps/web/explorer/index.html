@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Moodify · Listening studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar">
+<strong><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><g stroke="currentColor" stroke-linecap="round" stroke-width="4"><path d="M4 15v7m7-13v19m7-24v28m7-22v16m7-12v7"/></g></svg>Moodify</strong>
+<label class="search"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="Search songs, artists or instruments" placeholder="Search songs, artists, instruments…" autocomplete="off"><kbd>/</kbd></label>
+<button id="open">↑ &nbsp; Open audio</button><input id="file" type="file" accept="audio/*,.flac,.ogg,.wav,.mp3" hidden></div></header>
+<main>
+<aside id="library"><div class="listhead"><h2>Library</h2><span id="count"></span></div>
+<div class="filters"><button id="featured" aria-pressed="true">Studio ready</button><button id="all">All songs</button><button id="liked">♡ Saved</button></div>
+<div id="results"></div><button id="more" hidden>Load more</button>
+<p id="hint">These songs are ready to remix. Pick one to hear the full track.</p></aside>
+<div class="workspace">
+<div id="notice" role="status" hidden></div>
+<section class="hero">
+<div id="scene" aria-hidden="true"></div>
+<div class="caption"><small id="kind">LISTENING STUDIO</small>
+<h1 id="title">Find your sound</h1><p id="meta">Choose a song from the library.</p>
+<div class="row" id="shortcuts" hidden><button id="karaoke">Remove vocals</button><button id="voice">Just vocals</button></div></div>
+<div class="transport" hidden id="transport">
+<button id="prev" aria-label="Previous song">◀</button><button id="play" aria-label="Play">▶</button><button id="next" aria-label="Next song">▶</button>
+<span id="clock">0:00</span>
+<div id="rail"><canvas id="wave"></canvas><div id="line"></div><input id="seek" aria-label="Seek" type="range" min="0" value="0" step=".01"></div>
+<span id="duration"></span><button id="loop" aria-pressed="false" title="Repeat four seconds">Loop</button>
+<input id="volume" aria-label="Playback volume" type="range" value="80" min="0" max="100">
+</div></section>
+<div class="row" id="job" hidden><span id="status"></span><button id="prepare">Isolate instruments</button><button id="cancel">Cancel</button></div>
+<div id="studio" hidden>
+<nav aria-label="Explore recording"></nav>
+<section id="view"></section>
+<footer><span id="ask"></span><button id="yes">Yes</button><button id="no">No</button><a id="json" download="moodify.json">Export analysis ↓</a></footer>
+</div>
+<div id="credit"></div>
+</div>
+</main><script type="module" src="app.js"></script>
+</body></html>
