@@ -308,4 +308,100 @@ def feedback(vote: Vote):
     return {"saved": True}
 
 
+def song_dna(raw, track=None, vocal=False):
+    from moodify import dna
+
+    if not models or not (models / "dna.json").is_file():
+        raise HTTPException(503, "Local Song DNA weights unavailable")
+    if not slots_dna.acquire(blocking=False):
+        raise HTTPException(429, "Song DNA is busy")
+    try:
+        if vocal:
+            return dna.vocal_excerpt(raw, models)
+        return dna.contextualize(dna.predict(raw, models), track)
+    except InvalidAudio as exc:
+        raise HTTPException(422, str(exc)) from exc
+    except (ImportError, OSError, RuntimeError, ValueError, KeyError) as exc:
+        raise HTTPException(503, "Song DNA inference unavailable") from exc
+    finally:
+        slots_dna.release()
+
+
+slots_dna = BoundedSemaphore(1)
+
+
+@app.get("/v1/dna/{code}")
+def track_dna(code: str):
+    path = library.location(root, lookup(code))
+    if not path.is_file():
+        raise HTTPException(409, "Prepare this track first")
+    if path.stat().st_size > LIMIT:
+        raise HTTPException(413)
+    return song_dna(path.read_bytes(), lookup(code))
+
+
+async def upload_analysis(request: Request, vocal: bool):
+    from starlette.concurrency import run_in_threadpool
+
+    raw = bytearray()
+    async for block in request.stream():
+        if len(raw) + len(block) > (4 * 1024**2 if vocal else LIMIT):
+            raise HTTPException(413)
+        raw.extend(block)
+    return await run_in_threadpool(song_dna, bytes(raw), None, vocal)
+
+
+@app.post("/v1/dna")
+async def audio_dna(request: Request):
+    return await upload_analysis(request, False)
+
+
+@app.post("/v1/vocal-technique")
+async def vocal_technique(request: Request):
+    return await upload_analysis(request, True)
+
+
+class Correction(BaseModel):
+    sha256: str = Field(pattern="^[0-9a-f]{64}$")
+    group: Literal[
+        "genre",
+        "subgenre",
+        "instrumentation",
+        "vocal_style",
+        "delivery",
+        "production",
+        "mood",
+        "atmosphere",
+        "emotion_cues",
+        "emotion",
+    ]
+    label: str = Field(min_length=1, max_length=80, pattern=r"^\S[^\r\n]*$")
+    action: Literal["agree", "reject", "missing"]
+    version: int = Field(ge=1, le=100)
+
+
+@app.post("/v1/dna/corrections", status_code=201)
+def correct_dna(item: Correction):
+    directory = cache.parent / (cache.name + "-dna-corrections") / item.sha256
+    directory.mkdir(parents=True, exist_ok=True)
+    key = uuid4().hex
+    temp = directory / (key + ".tmp")
+    temp.write_text(item.model_dump_json(), encoding="utf8")
+    temp.replace(directory / (key + ".json"))
+    return {"saved": True, "id": key}
+
+
+@app.get("/v1/dna/corrections/{digest}")
+def dna_history(digest: str):
+    import json
+
+    if len(digest) != 64 or any(ch not in "0123456789abcdef" for ch in digest):
+        raise HTTPException(404)
+    directory = cache.parent / (cache.name + "-dna-corrections") / digest
+    return [
+        json.loads(p.read_text(encoding="utf8"))
+        for p in sorted(directory.glob("*.json"), key=lambda f: f.stat().st_mtime_ns)
+    ]
+
+
 app.mount("/", StaticFiles(directory=web / "explorer", html=True), name="explorer")
