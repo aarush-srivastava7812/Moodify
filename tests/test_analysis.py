@@ -116,3 +116,144 @@ class TestAnalysis(unittest.TestCase):
     def test_short(self):
         result, _, _ = self.run_audio(wav(clicks(120)[:80000]))
         self.assertIsNone(result["analysis"]["rhythm"]["bpm"])
+
+    def test_evidence_and_recovery(self):
+        raw = wav(clicks(120))
+        report, folder, _ = self.run_audio(raw)
+        self.assertEqual(len(report["spectral_embedding"]), 128)
+        self.assertTrue(report["moments"])
+        for item in report["moments"]:
+            part = report["parts"][item["stem"]]
+            self.assertEqual(max(part["rms_dbfs"]), item["peak_dbfs"])
+            self.assertLessEqual(item["end_s"], report["duration_s"])
+        (folder / "harmonic.wav").rename(folder / "damaged.wav")
+        repaired, path, hit = self.run_audio(raw)
+        self.assertFalse(hit)
+        self.assertTrue((path / "harmonic.wav").is_file())
+        self.assertEqual(repaired, report)
+
+    def test_feedback_is_local(self):
+        cache = self.cache / "results"
+        report, _, _ = analyze(wav(clicks(120)), cache=cache)
+        with patch.object(analysis, "cache", cache), TestClient(analysis.app) as client:
+            self.assertIn("moments", client.get("/v1/schema").json()["properties"])
+            vote = dict(recording=report["id"], topic="rhythm", helpful=True, second=1)
+            self.assertEqual(client.post("/v1/feedback", json=vote).status_code, 201)
+            self.assertEqual(
+                len(list((self.cache / "results-feedback").glob("*.json"))), 1
+            )
+            vote["recording"] = "../"
+            self.assertEqual(client.post("/v1/feedback", json=vote).status_code, 422)
+
+    def test_catalog_quick_and_studio(self):
+        from contextlib import ExitStack
+
+        source = self.cache / "song.wav"
+        source.write_bytes(wav(clicks(120)))
+        item = dict(id="sample", title="Click Track", artist="Test", local=source)
+        with ExitStack() as stack:
+            for key, value in dict(
+                cache=self.cache / "cache",
+                root=self.cache,
+                tracks={"sample": item},
+                models=None,
+            ).items():
+                stack.enter_context(patch.object(analysis, key, value))
+            stack.enter_context(patch.dict("os.environ", {"MOODIFY_DEMUCS": ""}))
+            client = stack.enter_context(TestClient(analysis.app))
+            self.assertEqual(
+                client.get("/v1/tracks?q=TEST+click&offline=true").json()["total"], 1
+            )
+            self.assertEqual(client.post("/v1/tracks/missing/jobs").status_code, 404)
+
+            def job(mode):
+                res = client.post("/v1/tracks/sample/jobs?mode=" + mode)
+                self.assertEqual(res.status_code, 202)
+                return client.get("/v1/jobs/" + res.json()["job"]).json()
+
+            with analysis.slots["studio"]:
+                quick = job("quick")
+                self.assertFalse(client.get(quick["export"]).json()["stems"])
+                self.assertTrue(job("quick")["cached"])
+            studio = job("studio")
+            self.assertNotEqual(studio["recording"], quick["recording"])
+            self.assertEqual(client.get("/v1/ready").json()["total"], 1)
+            session = client.get("/v1/session/sample").json()
+            self.assertEqual(session["mode"], "studio")
+            self.assertEqual(
+                client.get(session["parts"]["harmonic.wav"]).status_code, 200
+            )
+            folder = self.cache / "cache" / studio["recording"]
+            (folder / "harmonic.wav").rename(folder / "missing.wav")
+            self.assertEqual(client.get("/v1/ready").json()["total"], 0)
+            self.assertEqual(client.get("/v1/session/sample").json()["mode"], "quick")
+            self.assertFalse(job("studio")["cached"])
+            self.assertEqual(client.get("/v1/ready").json()["total"], 1)
+            path = "/v1/mix/" + studio["recording"]
+            url = path + "?harmonic=0.5&percussive=0.5"
+            response = client.get(url)
+            audio, rate = sf.read(io.BytesIO(response.content))
+            self.assertEqual(rate, 16000)
+            np.testing.assert_allclose(audio, clicks(120) * 0.5, atol=0.00004)
+            for start, end in [(0, 3), (40, 51), (91, 67671)]:
+                ranged = client.get(url, headers={"range": f"bytes={start}-{end}"})
+                self.assertEqual(ranged.status_code, 206)
+                self.assertEqual(ranged.content, response.content[start : end + 1])
+            self.assertEqual(
+                client.get(url, headers={"range": "bytes=9999999999-"}).status_code, 416
+            )
+            for params in [
+                "harmonic=nan",
+                "vocals=1&harmonic=1",
+                "not-a-stem=1",
+                "harmonic=-1",
+            ]:
+                self.assertEqual(client.get(path + "?" + params).status_code, 422)
+
+    def test_bad_publisher_audio_is_never_cached(self):
+        from moodify import library
+        import httpx
+        from contextlib import nullcontext
+
+        item = dict(
+            id="USUAN1400049",
+            url=library.BASE + "mp3-royaltyfree/example.mp3",
+            duration_s=223,
+        )
+        response = httpx.Response(
+            200, content=b"not audio", request=httpx.Request("GET", item["url"])
+        )
+        with patch.object(library.httpx, "stream", return_value=nullcontext(response)):
+            with self.assertRaises(RuntimeError):
+                library.acquire(self.cache, item)
+        self.assertEqual(list(self.cache.iterdir()), [])
+
+    def test_double_time(self):
+        from moodify.library import tempo_evidence
+
+        rhythm = dict(bpm=191.95, beats_s=[0, 0.31, 0.62, 0.93], downbeats_s=[0.31])
+        info = tempo_evidence({"publisher_bpm": "96"}, rhythm)
+        self.assertEqual(info["relation"], "double-time")
+        self.assertEqual(info["estimated_bpm"], 191.95)
+        self.assertEqual(info["alternate_beats_s"], [0.31, 0.93])
+        self.assertIsNone(tempo_evidence({}, rhythm)["relation"])
+
+    def test_cancel_before_analysis_releases_worker(self):
+        import asyncio
+        from fastapi import BackgroundTasks
+
+        tasks = BackgroundTasks()
+        slot = analysis.slots["quick"]
+        with (
+            patch.object(analysis, "cache", self.cache),
+            TestClient(analysis.app) as client,
+        ):
+            self.assertTrue(slot.acquire(blocking=False))
+            job = analysis.schedule(tasks, wav(clicks(120)), "quick")["job"]
+            url = "/v1/jobs/" + job
+            self.assertEqual(client.delete(url).json()["status"], "cancelling")
+            asyncio.run(tasks())
+            self.assertEqual(client.get(url).json()["status"], "cancelled")
+            self.assertFalse(list(self.cache.iterdir()))
+            self.assertTrue(slot.acquire(blocking=False))
+            slot.release()
