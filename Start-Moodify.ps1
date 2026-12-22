@@ -10,4 +10,3 @@ $env:OMP_NUM_THREADS="4"
 $env:MKL_NUM_THREADS="4"
 if(Test-Path data/Karissa_Hobbs_-_Lets_Go_Fishin.hq.ogg){$env:MOODIFY_SAMPLE="data/Karissa_Hobbs_-_Lets_Go_Fishin.hq.ogg"}
 .venv/Scripts/python.exe -m uvicorn api.analysis:app --host 127.0.0.1 --port $Port
-

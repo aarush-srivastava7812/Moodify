@@ -1,5 +1,14 @@
 # Moodify 🎵
 
+## Development milestones
+
+- [B0 and B1 verification](docs/b0-b1-verification.md) covers audio analysis, separation and the regression controls.
+- [Full recordings and the F1 listening studio](docs/full-recordings.md) explains local playback and setup.
+- [B2 Song DNA research](docs/b2-dna.md) tracks instrument, vocal and emotion benchmarks and their limitations.
+
+Local research weights, private recordings and training datasets are excluded from this repository.
+
+
 [Local recording analysis](docs/analysis-backend.md) Â· [Source separation and evaluation](docs/isolation.md) Â· [Web app](apps/web/) Â· [Catalog service](services/catalog/)
 
 The original recommendation project continues below.

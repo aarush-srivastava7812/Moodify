@@ -18,4 +18,3 @@ with httpx.Client(base_url="http://127.0.0.1:8011",trust_env=False) as c:
     for name in report.stems:
         assert c.get(done["export"].replace("analysis.json",name),headers={"Range":"bytes=0-3"}).content==b"RIFF"
     print("Recovered, validated schema, replayed cache and checked",len(report.stems),"stem ranges")
-
