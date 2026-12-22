@@ -1,0 +1,98 @@
+{
+  "msd-musicnn-1.json": {
+    "url": "https://essentia.upf.edu/models/autotagging/msd/msd-musicnn-1.json",
+    "sha256": "24842b068b5c09dce033a0bcb41d450e4e469352b799e831ac7728c93bbfb6be"
+  },
+  "msd-musicnn-1.onnx": {
+    "url": "https://essentia.upf.edu/models/autotagging/msd/msd-musicnn-1.onnx",
+    "sha256": "49668ffec47e52e94b96f45930bb46a28a1368d4bdfb5c05378fa834aca616e1"
+  },
+  "deam-msd-musicnn-2.json": {
+    "url": "https://essentia.upf.edu/models/classification-heads/deam/deam-msd-musicnn-2.json",
+    "sha256": "079df8d538d093ba35c34b7fbee01ff2773c4469be5281520f55d585295a3c58"
+  },
+  "deam-msd-musicnn-2.pb": {
+    "url": "https://essentia.upf.edu/models/classification-heads/deam/deam-msd-musicnn-2.pb",
+    "sha256": "beb5eeb0909266eeb78b8d6bb1323b10829cf2fe55e3c01a13fa1846fa98b371"
+  },
+  "emomusic-msd-musicnn-2.json": {
+    "url": "https://essentia.upf.edu/models/classification-heads/emomusic/emomusic-msd-musicnn-2.json",
+    "sha256": "fe393417b709080582201f15624460882702d596b534344d00f7a256db87c5a8"
+  },
+  "emomusic-msd-musicnn-2.pb": {
+    "url": "https://essentia.upf.edu/models/classification-heads/emomusic/emomusic-msd-musicnn-2.pb",
+    "sha256": "fcfb486510213b35e0a691975325f58170f648ad4a02d749bce790da13ded43b"
+  },
+  "discogs-effnet-bs64-1.json": {
+    "url": "https://essentia.upf.edu/models/feature-extractors/discogs-effnet/discogs-effnet-bs64-1.json",
+    "sha256": "a35003202384735c33154e20264267f9941705218a7b93202b655a1d408d4ff6"
+  },
+  "discogs-effnet-bs64-1.pb": {
+    "url": "https://essentia.upf.edu/models/feature-extractors/discogs-effnet/discogs-effnet-bs64-1.pb",
+    "sha256": "3ed9af50d5367c0b9c795b294b00e7599e4943244f4cbd376869f3bfc87721b1"
+  },
+  "mtg_jamendo_genre-discogs-effnet-1.json": {
+    "url": "https://essentia.upf.edu/models/classification-heads/mtg_jamendo_genre/mtg_jamendo_genre-discogs-effnet-1.json",
+    "sha256": "b0ae89110ddbdba5ed3ad375910b1cffc738436fbb4138ac4c2801b48fc5ec59"
+  },
+  "mtg_jamendo_genre-discogs-effnet-1.pb": {
+    "url": "https://essentia.upf.edu/models/classification-heads/mtg_jamendo_genre/mtg_jamendo_genre-discogs-effnet-1.pb",
+    "sha256": "a46f94fd85b03b403d6498a820e3ee652e05a24fc2a344d84545ac36224e698e"
+  },
+  "mtg_jamendo_instrument-discogs-effnet-1.json": {
+    "url": "https://essentia.upf.edu/models/classification-heads/mtg_jamendo_instrument/mtg_jamendo_instrument-discogs-effnet-1.json",
+    "sha256": "7d02204c6451b5615e2968ec6364bbae3b915c886e608f05f00d3a38dc5177c4"
+  },
+  "mtg_jamendo_instrument-discogs-effnet-1.pb": {
+    "url": "https://essentia.upf.edu/models/classification-heads/mtg_jamendo_instrument/mtg_jamendo_instrument-discogs-effnet-1.pb",
+    "sha256": "2e8c3003c722e098da371b6a1f7ad0ce62fac0dcfc09c7c7997d430941196c2a"
+  },
+  "mtg_jamendo_moodtheme-discogs-effnet-1.json": {
+    "url": "https://essentia.upf.edu/models/classification-heads/mtg_jamendo_moodtheme/mtg_jamendo_moodtheme-discogs-effnet-1.json",
+    "sha256": "d62cd90263e4d613fa7fcce7a831e339450394794af63685f96e065c1a896ab0"
+  },
+  "mtg_jamendo_moodtheme-discogs-effnet-1.pb": {
+    "url": "https://essentia.upf.edu/models/classification-heads/mtg_jamendo_moodtheme/mtg_jamendo_moodtheme-discogs-effnet-1.pb",
+    "sha256": "03f2b047020aee4ab39f8880da7bdae2a36d06a1508d656c6d424ad4d6de07a9"
+  },
+  "voice_instrumental-musicnn-msd-2.json": {
+    "url": "https://essentia.upf.edu/models/classifiers/voice_instrumental/voice_instrumental-musicnn-msd-2.json",
+    "sha256": "5d30ae8919c47c1097f8b5e782657aec1afa472bd419ef050c57d2ab3b163a65"
+  },
+  "voice_instrumental-musicnn-msd-2.pb": {
+    "url": "https://essentia.upf.edu/models/classifiers/voice_instrumental/voice_instrumental-musicnn-msd-2.pb",
+    "sha256": "b734bca3fc99257cf0088211b44bd36e8a26fbb1f9ce67e1e97d39f188094b0a"
+  },
+  "mood_happy-musicnn-msd-2.json": {
+    "url": "https://essentia.upf.edu/models/classifiers/mood_happy/mood_happy-musicnn-msd-2.json",
+    "sha256": "de2b76a3f9fa23c4e5c33d58331bc240b19521c4705fb956709b6d596003171e"
+  },
+  "mood_happy-musicnn-msd-2.pb": {
+    "url": "https://essentia.upf.edu/models/classifiers/mood_happy/mood_happy-musicnn-msd-2.pb",
+    "sha256": "db888fca780ea850d7a5016a281056b5a951adf01e6e8ea606fd09924a6a17fa"
+  },
+  "mood_relaxed-musicnn-msd-2.json": {
+    "url": "https://essentia.upf.edu/models/classifiers/mood_relaxed/mood_relaxed-musicnn-msd-2.json",
+    "sha256": "25ecb028403dd99c697b58d4af009daaa8acaafaff5cddae383f105138ab84a5"
+  },
+  "mood_relaxed-musicnn-msd-2.pb": {
+    "url": "https://essentia.upf.edu/models/classifiers/mood_relaxed/mood_relaxed-musicnn-msd-2.pb",
+    "sha256": "2ba595cf1573550a5957e727b7ecb21ace442b8b6f271d19a13628e35004c4bc"
+  },
+  "mood_sad-musicnn-msd-2.json": {
+    "url": "https://essentia.upf.edu/models/classifiers/mood_sad/mood_sad-musicnn-msd-2.json",
+    "sha256": "4fb4d26eedc580f70cb4c2a2e10ee97b4456d3c6373b4677d79ecf69f6c5da47"
+  },
+  "mood_sad-musicnn-msd-2.pb": {
+    "url": "https://essentia.upf.edu/models/classifiers/mood_sad/mood_sad-musicnn-msd-2.pb",
+    "sha256": "20e2a3e07d8d6db55f18e6a7cfee7ac129e7080533b4bbc270fb018644ad50aa"
+  },
+  "mood_party-musicnn-msd-2.json": {
+    "url": "https://essentia.upf.edu/models/classifiers/mood_party/mood_party-musicnn-msd-2.json",
+    "sha256": "4bbd23c36de3782904f0ab12a9385cd93f7ad696f3887189a4e612323f32e637"
+  },
+  "mood_party-musicnn-msd-2.pb": {
+    "url": "https://essentia.upf.edu/models/classifiers/mood_party/mood_party-musicnn-msd-2.pb",
+    "sha256": "0961cd73655f45963273e88b039d8fbba5f750431ecaff3b69afd1ae4ffa0154"
+  }
+}
