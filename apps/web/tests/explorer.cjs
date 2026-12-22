@@ -1,0 +1,48 @@
+const {chromium}=require('playwright-core')
+const assert=require('node:assert/strict')
+;(async()=>{
+ const browser=await chromium.launch({channel:'chrome',headless:true,args:['--mute-audio']})
+ try{
+ for(const width of [1280,375]){
+  const p=await browser.newPage({viewport:{width,height:920},reducedMotion:width===375?'reduce':'no-preference'})
+  const errors=[]
+  p.on('response',res=>{if(res.status()>=400)console.log(res.status(),res.url())})
+  p.on('pageerror',e=>{errors.push(e.message);console.error(e.message)})
+  p.on('console',msg=>{if(msg.type()==='error')console.log(msg.text().slice(0,120))})
+  p.setDefaultTimeout(10000)
+  await p.goto('http://127.0.0.1:8011/')
+  const click=name=>p.getByRole('button',{name,exact:true}).click()
+  await p.waitForSelector('#studio:visible')
+  assert.equal(await p.locator('.track').count(),6)
+  await p.screenshot({path:'.cache/record-'+width+'.png'})
+  await click('Remove vocals')
+  await p.waitForFunction(()=>Number(document.querySelector('#seek').value)>.2)
+  await click('Solo Bass')
+  await click('Pause')
+  const download=p.waitForEvent('download')
+  await click('Save mix ↓')
+  assert.match((await download).suggestedFilename(),/wav$/)
+  for(const name of ['Discover','Beat lab','Piano','Sound art','Games','Mixer']){
+   await click(name)
+   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),name+' overflow')
+   if(name==='Discover')await p.getByText('Solo loop').first().click()
+   if(name==='Beat lab')await click('Tap')
+   if(name==='Piano')await click('C')
+   if(name==='Games')await click('Missing part')
+  }
+  await p.locator('#search').fill('Vadodora')
+  await click('Play Vadodora by Kevin MacLeod')
+  await p.waitForFunction(()=>document.querySelector('#title').textContent==='Vadodora'&&document.querySelector('#seek').max>220&&Number(document.querySelector('#seek').value)>.1)
+  await p.waitForSelector('#studio:visible')
+  await click('Save Vadodora')
+  await click('♡ Saved')
+  await p.waitForFunction(()=>document.querySelectorAll('.choice').length===1)
+  await click('Games')
+  await click('Name that bass')
+  await p.getByText('Which recording is this?').waitFor()
+  assert.deepEqual(errors,[])
+  console.log(width,'passed')
+  await p.close()
+ }
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})
