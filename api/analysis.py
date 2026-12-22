@@ -396,7 +396,12 @@ def track_journey(code: str, lyrics: bool = False):
         raise HTTPException(409, "Prepare this track first")
     if path.stat().st_size > LIMIT:
         raise HTTPException(413)
-    return journey_report(path.read_bytes(), lyrics)
+    result = journey_report(path.read_bytes(), lyrics)
+    item = lookup(code)
+    result["publisher"] = {
+        k: item[k] for k in ("instruments", "source", "title", "artist") if item.get(k)
+    }
+    return result
 
 
 @app.post("/v1/dna")

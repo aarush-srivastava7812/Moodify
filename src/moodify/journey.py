@@ -26,7 +26,14 @@ def structure(x):
         left = f[max(0, i - 3) : i].mean(0)
         right = f[i : i + 3].mean(0)
         novelty[i] = np.linalg.norm(left - right) + abs(levels[i] - levels[i - 1]) / 60
-    peaks = find_peaks(novelty, distance=6, prominence=0.12, height=0.22)[0]
+    baseline = np.median(novelty)
+    spread = np.median(abs(novelty - baseline))
+    peaks = find_peaks(
+        novelty,
+        distance=6,
+        prominence=max(0.06, 2 * spread),
+        height=max(0.10, baseline + 2 * spread),
+    )[0]
     bounds = [0, *[int(i) for i in peaks if 4 <= i <= duration - 4], duration]
     sections = []
     for a, b in zip(bounds, bounds[1:]):
@@ -42,7 +49,9 @@ def structure(x):
     repeats = []
     if len(f) >= 2 * width:
         sim = f @ f.T
-        for i in range(2, len(f) - 2 * width + 1):
+        typical = float(np.median(sim))
+        cutoff = typical + max(0.005, 0.45 * (1 - typical))
+        for i in range(len(f) - 2 * width + 1):
             if np.mean(levels[i : i + width]) < -60:
                 continue
             scores = np.mean(
@@ -54,11 +63,7 @@ def structure(x):
             )
             j = i + width + int(scores.argmax())
             score = float(scores.max())
-            if (
-                score > 0.83
-                and score > np.median(sim) + 0.06
-                and np.mean(levels[j : j + width]) > -60
-            ):
+            if score > 0.83 and score > cutoff and np.mean(levels[j : j + width]) > -60:
                 repeats.append(
                     dict(
                         start_s=i,
