@@ -60,3 +60,7 @@ Run from the repository root with PYTHONPATH=src and the local research dependen
 - Place https://os.unil.cloud.switch.ch/fma/fma_metadata.zip under data/. Save the test parquet from https://huggingface.co/datasets/DynamicSuperb/InstrumentCombinationRecognition_OpenMIC-2018 as data/DynamicSuperb.parquet. Run openmic_features.py and artist_eval.py 0.5 for the preliminary check. Then fetch_openmic.py, multiartist.py, train_openmic.py and check_openmic.py for https://huggingface.co/datasets/CPJKU/openmic . Use a fresh output folder for cached features if the corpus changes.
 - Run b2emotion.py with shard arguments 0, 1 and 2 separately then validate_emotion.py. The final script saves the two local scale mappings.
 - Inspect data/om-results.json and data/singer-report.json for per-class results. Restart the local backend after changing weights.
+
+### Full-recording transfer check
+
+Run benchmarks/full_song_transfer.py with the local B2 weights and b2confirm recordings. On the same 15 shared classes, the publisher-adjusted ranker recovered 37 of 46 eligible credits in its top five on 40 tracks. OpenMIC recovered 33. These recordings come from one composer and were used in earlier evaluations. The clip improvement did not transfer here. Retain the publisher ranking for full-recording comparisons and OpenMIC for short windows. The B2 implementation covers the planned experimental heads, confidence mapping and baselines. It does not establish commercial-song or regional accuracy.
