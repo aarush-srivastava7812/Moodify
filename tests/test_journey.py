@@ -24,3 +24,32 @@ class Journey(unittest.TestCase):
         d = structure(np.sin(2 * np.pi * 300 * np.arange(23 * RATE) / RATE))
         self.assertFalse(d["hook_candidates"])
         self.assertFalse(d["transitions"])
+
+
+class Lyrics(unittest.TestCase):
+    def test_multilingual_contrast(self):
+        from moodify.lyrics import align
+
+        for lang, word in [("es", "dolor"), ("hi", "दर्द"), ("en", "tears")]:
+            result = align(
+                [dict(text=word, start_s=3)],
+                lang,
+                [dict(start_s=3, end_s=6, emotion=dict(valence=7))],
+            )
+            self.assertTrue(result[0]["possible_contrast"])
+        self.assertEqual(align([dict(text="love", start_s=0)], "fr", []), [])
+
+    def test_api_without_weights(self):
+        import io, soundfile
+        from api import analysis
+        from unittest.mock import patch
+        from fastapi.testclient import TestClient
+
+        buf = io.BytesIO()
+        soundfile.write(buf, np.sin(np.arange(4 * RATE)), RATE, format="WAV")
+        with patch.object(analysis, "models", None):
+            c = TestClient(analysis.app)
+            self.assertEqual(c.post("/v1/journey", content=b"bad").status_code, 422)
+            r = c.post("/v1/journey?lyrics=true", content=buf.getvalue()).json()
+            self.assertEqual(r["lyrics"]["status"], "unavailable")
+            self.assertEqual(r["duration_s"], 4)

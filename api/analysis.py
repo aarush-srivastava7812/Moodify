@@ -340,15 +340,63 @@ def track_dna(code: str):
     return song_dna(path.read_bytes(), lookup(code))
 
 
-async def upload_analysis(request: Request, vocal: bool):
-    from starlette.concurrency import run_in_threadpool
+async def read_audio(request: Request, vocal: bool = False):
 
     raw = bytearray()
     async for block in request.stream():
         if len(raw) + len(block) > (4 * 1024**2 if vocal else LIMIT):
             raise HTTPException(413)
         raw.extend(block)
-    return await run_in_threadpool(song_dna, bytes(raw), None, vocal)
+    return bytes(raw)
+
+
+async def upload_analysis(request: Request, vocal: bool):
+    from starlette.concurrency import run_in_threadpool
+
+    return await run_in_threadpool(
+        song_dna, await read_audio(request, vocal), None, vocal
+    )
+
+
+def journey_report(raw, lyrics):
+    from moodify import journey
+    from moodify.lyrics import transcribe
+
+    if not slots_dna.acquire(blocking=False):
+        raise HTTPException(429, "Analysis busy")
+    try:
+        result, x = journey.analyze(raw, models)
+        result["lyrics"] = (
+            transcribe(
+                x, models / "whisper-tiny" if models else None, result["windows"]
+            )
+            if lyrics
+            else {"status": "disabled"}
+        )
+        return result
+    except InvalidAudio as exc:
+        raise HTTPException(422, str(exc)) from exc
+    except (ImportError, RuntimeError, ValueError, OSError, KeyError) as exc:
+        raise HTTPException(503, "Journey analysis unavailable") from exc
+    finally:
+        slots_dna.release()
+
+
+@app.post("/v1/journey")
+async def upload_journey(request: Request, lyrics: bool = False):
+    from starlette.concurrency import run_in_threadpool
+
+    return await run_in_threadpool(journey_report, await read_audio(request), lyrics)
+
+
+@app.get("/v1/journey/{code}")
+def track_journey(code: str, lyrics: bool = False):
+    path = library.location(root, lookup(code))
+    if not path.is_file():
+        raise HTTPException(409, "Prepare this track first")
+    if path.stat().st_size > LIMIT:
+        raise HTTPException(413)
+    return journey_report(path.read_bytes(), lyrics)
 
 
 @app.post("/v1/dna")
