@@ -65,3 +65,33 @@ class Evaluation(unittest.TestCase):
         from benchmarks.lyrics_eval import edit, tokens
 
         self.assertEqual(edit(tokens("My love, love"), tokens("my love")), 1)
+
+
+class Checkpoint(unittest.TestCase):
+    def test_local_model_preference_and_fallback(self):
+        from moodify.lyrics import local_transcript
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+
+        with TemporaryDirectory() as path:
+            root = Path(path)
+            for name in ("whisper-small", "whisper-tiny"):
+                (root / name).mkdir()
+                (root / name / "model.bin").touch()
+            with patch(
+                "moodify.lyrics.transcribe", return_value={"status": "experimental"}
+            ):
+                result = local_transcript([], root, [])
+                self.assertEqual(result["model"], "whisper-small")
+                self.assertTrue(result["requires_review"])
+            with patch(
+                "moodify.lyrics.transcribe",
+                side_effect=[
+                    {"status": "unavailable"},
+                    {"status": "insufficient_speech"},
+                ],
+            ):
+                self.assertEqual(
+                    local_transcript([], root, [])["model"], "whisper-tiny"
+                )

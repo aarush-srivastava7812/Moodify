@@ -360,16 +360,14 @@ async def upload_analysis(request: Request, vocal: bool):
 
 def journey_report(raw, lyrics):
     from moodify import journey
-    from moodify.lyrics import transcribe
+    from moodify.lyrics import local_transcript
 
     if not slots_dna.acquire(blocking=False):
         raise HTTPException(429, "Analysis busy")
     try:
         result, x = journey.analyze(raw, models)
         result["lyrics"] = (
-            transcribe(
-                x, models / "whisper-tiny" if models else None, result["windows"]
-            )
+            local_transcript(x, models, result["windows"])
             if lyrics
             else {"status": "disabled"}
         )

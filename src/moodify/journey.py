@@ -105,6 +105,16 @@ def analyze(raw, folder=None):
     report = structure(x)
     report.update(
         experimental=True,
+        schema_version="journey-1",
+        reliability=dict(
+            sections="candidate",
+            hook_candidates="candidate",
+            activity="clip_estimate",
+            emotion="window_estimate",
+            regional_instruments="unsupported",
+            raga="unsupported",
+            tala="unsupported",
+        ),
         windows=[],
         unavailable=["raga", "tala", "regional_instruments"],
         interpretation="Repeated passages are hook candidates. Boundaries and local scores are estimates.",

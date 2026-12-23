@@ -103,3 +103,14 @@ def transcribe(x, path, windows):
         theme_language_supported=lang in LEXICON,
         warning="Speech recognition can invent or omit sung words. Themes are keyword cues.",
     )
+
+
+def local_transcript(x, folder, windows):
+    if folder is not None:
+        for name in ("whisper-small", "whisper-tiny"):
+            path = folder / name
+            if (path / "model.bin").is_file():
+                result = transcribe(x, path, windows)
+                if result["status"] != "unavailable":
+                    return dict(result, model=name, requires_review=True)
+    return {"status": "unavailable"}
