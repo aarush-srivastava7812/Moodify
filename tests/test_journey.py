@@ -53,3 +53,15 @@ class Lyrics(unittest.TestCase):
             r = c.post("/v1/journey?lyrics=true", content=buf.getvalue()).json()
             self.assertEqual(r["lyrics"]["status"], "unavailable")
             self.assertEqual(r["duration_s"], 4)
+
+
+class Evaluation(unittest.TestCase):
+    def test_one_prediction_cannot_match_two_boundaries(self):
+        from benchmarks.boundaries import match
+
+        self.assertEqual(match([5, 6], [5.5], 0.5), (1, 1, 2))
+
+    def test_repeated_words_count_once_each(self):
+        from benchmarks.lyrics_eval import edit, tokens
+
+        self.assertEqual(edit(tokens("My love, love"), tokens("my love")), 1)
