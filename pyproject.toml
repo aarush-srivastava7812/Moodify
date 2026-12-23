@@ -9,6 +9,7 @@ requires-python = ">=3.11"
 dependencies = ["pydantic>=2.10,<3", "numpy>=1.26", "scipy>=1.12", "soundfile>=0.12", "pyloudnorm>=0.1.1"]
 
 [project.optional-dependencies]
+lyrics = ["faster-whisper>=1.1,<2"]
 training = ["duckdb>=1", "scikit-learn>=1.4", "threadpoolctl>=3"]
 api = ["fastapi>=0.115,<1", "uvicorn>=0.34,<1", "httpx>=0.28,<1"]
 isolation = ["demucs==4.0.1", "torch==2.8.0", "torchaudio==2.8.0"]
