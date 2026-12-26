@@ -6,6 +6,8 @@ A listener points to a moment and asks *why does that feel different this time?*
 
 Start with [the research and examples](RESEARCH.md) or [the proposed measures and experiment](METRICS.md).
 
+The second pass compares [game scores and musical storytelling](STORY.md) with [research on learning, attention and composition](LISTENING-LAB.md). It proposes a new first test for storytelling. Does hearing one new fact change what a listener notices in an unchanged recording? The earlier impact test remains a separate option for testing the audio engine.
+
 ## What a useful answer sounds like
 
 > The second entrance might feel bigger because the low sound disappears just before it. The entrance itself stays the same in this comparison. Listen again with the low sound left in. Does the entrance still feel as big?
