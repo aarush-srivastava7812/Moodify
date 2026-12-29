@@ -1,0 +1,7 @@
+# R1 continuous search protocol
+
+Freeze before seeing any continuous retrieval results. Utrecht is previously used for section ranking. Its complete tracks are new to this test. Report this as external annotation evidence with machine-derived endpoint checks, never independent listener timestamp verification.
+
+Use numeric song families divisible by three only for setting a cutoff. Keep the other families for evaluation. Map each section to the full recording via the nearest segment timbre vectors, with no pitch scoring. Accept a location only if at least six and 30% of the interior landmarks support one offset within 100 ms, early and late thirds agree, and no competing cluster beyond 400 ms reaches half its support. Report missing locations. Select the next eligible distinct version in each section group cyclically and include one different-family recording per query. Search the entire recordings with 400 ms centered pitch vectors, all 12 shifts and subsequence alignment. Compare against fixed pitch. Set the review cutoff to the largest unrelated development score per method. Count wrong work, both endpoints within 400 ms, interval overlap at least half, false reviews on absence and abstentions separately. Do not tune against these outcomes.
+
+Four separate outputs for the owner's five comparisons. Musical pitch correspondence, acoustic texture and level, reported feelings only, and direction of level change plus explicit phrase impressions. No invented mood labels or composite similarity score. Keep the earlier listening answers unchanged.

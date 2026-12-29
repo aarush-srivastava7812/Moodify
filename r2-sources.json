@@ -1,0 +1,480 @@
+{
+  "pairs": [
+    [
+      "blues",
+      11226,
+      275361
+    ],
+    [
+      "opera",
+      128039,
+      134299
+    ],
+    [
+      "folk-songs",
+      123798,
+      41434
+    ],
+    [
+      "classical",
+      118067,
+      130511
+    ],
+    [
+      "blues",
+      185601,
+      31396
+    ],
+    [
+      "blues",
+      39384,
+      40650
+    ],
+    [
+      "folk-songs",
+      122269,
+      127728
+    ],
+    [
+      "jazz",
+      20175,
+      25136
+    ],
+    [
+      "opera",
+      124944,
+      3936
+    ],
+    [
+      "opera",
+      121073,
+      126417
+    ],
+    [
+      "classical",
+      11761,
+      124858
+    ]
+  ],
+  "sources": {
+    "11226": {
+      "collection": "blues",
+      "title": "The Memphis blues",
+      "year": 1914,
+      "contributors": [
+        "Handy, W. C. -- Composer",
+        "Harvey, Morton -- Vocalist -- Tenor Vocal",
+        "Handy, W. C. -- Lyricist"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-Memphis-blues_jukebox-11226_001_00-00-02.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-Memphis-blues_jukebox-11226_002_00-00-09.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-Memphis-blues_jukebox-11226_002_00-00-57.wav"
+      ],
+      "sha256": [
+        "afd2158e0b9a6ebb5e55d6ae8ea42299e230355a993319cccdef0a7e487de256",
+        "99b2e202bad23e915d4a0b16d0b498a70a078aca11249eba483fb442a116f210",
+        "40acc42dce7ebcdcaa3ff6cc8af38652e84fa68000591ddc299f9d1b57aa1670"
+      ]
+    },
+    "275361": {
+      "collection": "blues",
+      "title": "The Memphis blues",
+      "year": 1914,
+      "contributors": [
+        "Handy, W. C. -- Composer",
+        "Victor Military Band -- Musical Group",
+        "King, Edward T. -- Conductor",
+        "Cupero, E. V.  -- Arranger"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-Memphis-blues_jukebox-275361_001_00-00-00.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-Memphis-blues_jukebox-275361_002_00-00-30.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-Memphis-blues_jukebox-275361_003_00-01-01.wav"
+      ],
+      "sha256": [
+        "4013d3cc5bfbcf93af43fea2005d46d5160080bd5df09498352e6a62082c3791",
+        "1ab80fb3c408ce51874892dfe1dd85c2d41861a92f21b6ce0bb53d33b32e135f",
+        "4148b3e6ad74330e54dac4ef19ae2dcd0466db16109a1717e619cfa6637c4262"
+      ]
+    },
+    "128039": {
+      "collection": "opera",
+      "title": "E lucevan le stelle",
+      "year": 1909,
+      "contributors": [
+        "Puccini, Giacomo -- Composer",
+        "Caruso, Enrico -- Vocalist -- Tenor Vocal"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/E-lucevan-le-stelle_jukebox-128039_001_00-01-31.wav"
+      ],
+      "sha256": [
+        "97e31c21f2f84b4411f137715536a20741964c69a9bde29c03285d9fd44220b8"
+      ]
+    },
+    "134299": {
+      "collection": "opera",
+      "title": "E lucevan le stelle",
+      "year": 1914,
+      "contributors": [
+        "Puccini, Giacomo -- Composer",
+        "Martinelli, Giovanni -- Vocalist -- Tenor Vocal",
+        "Rogers, Walter B.  -- Conductor"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/E-lucevan-le-stelle_jukebox-134299_001_00-01-02.wav"
+      ],
+      "sha256": [
+        "1ba601cfaa61d7a44c9ff63c7b038b7986854c3958905e2684a440392d01cb48"
+      ]
+    },
+    "123798": {
+      "collection": "folk-songs",
+      "title": "Devil's dream reel",
+      "year": 1906,
+      "contributors": [
+        "Rogers, Walter B.  -- Conductor",
+        "Victor Dance Orchestra -- Musical Group",
+        "Taylor, John -- Composer"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/Devils-dream-reel_jukebox-123798_001_00-00-00.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/Devils-dream-reel_jukebox-123798_002_00-00-30.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/Devils-dream-reel_jukebox-123798_003_00-01-00.wav"
+      ],
+      "sha256": [
+        "f0b80ccd67d28210b62e9b4bcae1fb6b7066855da34c3c1b1a80d7a47f1f7a14",
+        "87b1e93ef5e7f195c438f6e5741ed373f476e61a070d6f6c9b086197b323e4ce",
+        "b7fd77172a967a390cd4c4201ec5d8b23e9b70738c5003395e77094cb31ec357"
+      ]
+    },
+    "41434": {
+      "collection": "folk-songs",
+      "title": "Devil's dream reel",
+      "year": 1921,
+      "contributors": [
+        "Witzmann, John -- Instrumentalist -- Violin",
+        "Taylor, John [i.e., John Witzmann] -- Instrumentalist -- Violin",
+        "Bourdon, Rosario -- Conductor"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/Devils-dream-reel_jukebox-41434_001_00-00-00.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/Devils-dream-reel_jukebox-41434_002_00-00-30.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/Devils-dream-reel_jukebox-41434_003_00-01-00.wav"
+      ],
+      "sha256": [
+        "47fdc492ad0d66a844e7343c3d28c7915ce8824120279e0720461d1a5c126562",
+        "f5dc8f51a5b279721e9f058c739350737a9dbd57ecd36a1f71c6b5b4c6147727",
+        "3177d4a099e63940c4610fdc2483af4b47c759c754d9679dcf6d435904ae9c55"
+      ]
+    },
+    "118067": {
+      "collection": "classical",
+      "title": "Blue Danube waltz",
+      "year": 1912,
+      "contributors": [
+        "Strauss, Johann -- Composer",
+        "Sousa's Band -- Musical Group",
+        "Pryor, Arthur -- Conductor",
+        "Clarke, Herbert L.  -- Conductor",
+        "Victor Orchestra -- Musical Group",
+        "Rogers, Walter B.  -- Conductor"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Blue-Danube-waltz_jukebox-118067_001_00-00-07.wav"
+      ],
+      "sha256": [
+        "d70bc1e5321dcfd4c8b7bca3503e7caf27ff6e4c2bd46791fab8c486a03b82c5"
+      ]
+    },
+    "130511": {
+      "collection": "classical",
+      "title": "Blue Danube waltz",
+      "year": 1911,
+      "contributors": [
+        "Strauss, Johann -- Composer",
+        "Lyric Quartet -- Vocal Group"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Blue-Danube-waltz_jukebox-130511_001_00-01-06.wav"
+      ],
+      "sha256": [
+        "e06b15d52c6a8dacd686255003877181d2f5dd5b29578f072b5ce68ea3c9510c"
+      ]
+    },
+    "185601": {
+      "collection": "blues",
+      "title": "The alcoholic blues",
+      "year": 1919,
+      "contributors": [
+        "Arden, Victor -- Instrumentalist -- Piano",
+        "All Star Trio -- Musical Group",
+        "Wadsworth, Wheeler -- Instrumentalist -- Saxophone",
+        "Green, George Hamilton -- Instrumentalist -- Xylophone",
+        "Cowan, Rubey -- Composer",
+        "Von Tilzer, Albert -- Composer",
+        "Donaldson, Will -- Composer"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-alcoholic-blues_jukebox-185601_001_00-00-00.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-alcoholic-blues_jukebox-185601_002_00-00-30.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-alcoholic-blues_jukebox-185601_003_00-01-00.wav"
+      ],
+      "sha256": [
+        "848165281cef6f8bb68d1e97573da4dc821a79083699367289cbc2ad7aefc78d",
+        "a026ea107a946a6d7f6cf55acead7f0de8f64a77a8dea938de8e99304170095d",
+        "d8021989c8a7c8cf7dbd64b2b6422c53aa4700afb8acb7630a429490acbe4dd3"
+      ]
+    },
+    "31396": {
+      "collection": "blues",
+      "title": "The alcoholic blues",
+      "year": 1919,
+      "contributors": [
+        "Laska, Edward -- Lyricist",
+        "Murray, Billy -- Vocalist -- Tenor Vocal",
+        "Von Tilzer, Albert -- Composer",
+        "Bourdon, Rosario -- Conductor"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-alcoholic-blues_jukebox-31396_001_00-00-00.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-alcoholic-blues_jukebox-31396_002_00-00-30.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/The-alcoholic-blues_jukebox-31396_003_00-01-00.wav"
+      ],
+      "sha256": [
+        "c179c7b81ea61ad9be859319fe88e3ce74f63892d5bdbaaa5a1f9161313169ea",
+        "fb658d021ef62932c49f5bf734c320c440ee51377ab29437fe7c37dcbfe6af6c",
+        "fd335cafaba762bd027ec09e344c61056fe93dc2637d0b53f3ed08e8e072616a"
+      ]
+    },
+    "39384": {
+      "collection": "blues",
+      "title": "Home again blues",
+      "year": 1921,
+      "contributors": [
+        "Berlin, Irving -- Composer",
+        "Original Dixieland Jazz Band -- Musical Group",
+        "Edwards, Eddie -- Instrumentalist -- Trombone",
+        "Akst, Harry -- Composer",
+        "LaRocca, Nick -- Instrumentalist -- Cornet",
+        "Krueger, Benny -- Instrumentalist -- Alto Saxophone",
+        "Sbarbaro, Tony -- Instrumentalist -- Drums",
+        "Robinson, J. Russel -- Instrumentalist -- Piano",
+        "Shields, Larry -- Instrumentalist -- Clarinet"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/Home-again-blues_jukebox-39384_001_00-00-02.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/Home-again-blues_jukebox-39384_002_00-00-32.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/Home-again-blues_jukebox-39384_003_00-01-02.wav"
+      ],
+      "sha256": [
+        "459d44fcc0c9573a0157def6854a2116a4498b85aebd13baf7de32eb01a082ac",
+        "a63c17f64bfcb7ea2d63ce930c6e7c1fe79c90c9c2eb223ab474095e71b6680e",
+        "44c04e8ee39dc139acb3eea3d8272ea4a5f6853577fd1d4031e1b19fcca8e49d"
+      ]
+    },
+    "40650": {
+      "collection": "blues",
+      "title": "Home again blues",
+      "year": 1921,
+      "contributors": [
+        "Bourdon, Rosario -- Conductor",
+        "Stanley, Aileen -- Vocalist -- Soprano Vocal",
+        "Akst, Harry -- Composer",
+        "Berlin, Irving -- Composer"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/Home-again-blues_jukebox-40650_001_00-00-07.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/Home-again-blues_jukebox-40650_002_00-00-51.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-blues/Home-again-blues_jukebox-40650_003_00-01-08.wav"
+      ],
+      "sha256": [
+        "3bad690fde15176dff57e6cc20808b4e3be27ad1c229cf1566ce96474b7dcfe7",
+        "070a30001fdcdda6de17b3069b2f8e5e494282988709241060efd0db599c43c1",
+        "e885d4879d6e66cee41d39e8137e1bd3f03a83e87cf2753a725d79f625c83651"
+      ]
+    },
+    "122269": {
+      "collection": "folk-songs",
+      "title": "When you and I were young, Maggie",
+      "year": 1905,
+      "contributors": [
+        "Butterfield, James A. -- Composer",
+        "Jose, Richard -- Vocalist -- Countertenor Vocal",
+        "Johnson, George Washington -- Author"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/When-you-and-I-were-young-Maggie_jukebox-122269_001_00-00-15.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/When-you-and-I-were-young-Maggie_jukebox-122269_002_00-00-24.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/When-you-and-I-were-young-Maggie_jukebox-122269_003_00-00-37.wav"
+      ],
+      "sha256": [
+        "e24780378a242072a916c90b0f4919da03c2d75e2d883f665c48c52bf7f4f730",
+        "144a7e142adeab7fa78f9d1cbd0ee119f01ec426d0feb24e7bddae4cf156d97c",
+        "385f3c564d1d7ab2c1a74ad61b51a393ac1e32a320e305b421be346c341ec57c"
+      ]
+    },
+    "127728": {
+      "collection": "folk-songs",
+      "title": "When you and I were young, Maggie",
+      "year": 1909,
+      "contributors": [
+        "Macdonough, Harry -- Vocalist -- Tenor Vocal",
+        "Wheeler, Elizabeth -- Vocalist -- Soprano Vocal",
+        "Johnson, George Washington -- Author",
+        "Butterfield, James A. -- Composer"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/When-you-and-I-were-young-Maggie_jukebox-127728_001_00-00-01.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/When-you-and-I-were-young-Maggie_jukebox-127728_001_00-00-12.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/When-you-and-I-were-young-Maggie_jukebox-127728_002_00-00-12.wav"
+      ],
+      "sha256": [
+        "d9eb1cdbe18c0a1d61ee5cd42e37bdeb41742872257519c5d74fad340670b35f",
+        "2d62d8be33889f907c700cf01a0e8fc2c353c9e8b2ee87d3484da1cfeb08c721",
+        "2d62d8be33889f907c700cf01a0e8fc2c353c9e8b2ee87d3484da1cfeb08c721"
+      ]
+    },
+    "20175": {
+      "collection": "jazz",
+      "title": "Don't leave me, daddy",
+      "year": 1916,
+      "contributors": [
+        "Verges, Joe -- Composer",
+        "Harris, Marion -- Vocalist -- Soprano Vocal",
+        "Verges, Joe -- Lyricist",
+        "King's Orchestra -- Musical Group",
+        "King, Edward T. -- Conductor"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-jazz/Dont-leave-me-daddy_jukebox-20175_001_00-00-12.wav",
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-jazz/Dont-leave-me-daddy_jukebox-20175_002_00-00-58.wav"
+      ],
+      "sha256": [
+        "0adbe0daae8d17cb707329a414cdd6ef1908cece1cfbb5fe9b25c7fe99f04110",
+        "a14c4cb5e2f4d6e502af2ab17a58cf4cc976e41037e500109b601ced556a0fe9"
+      ]
+    },
+    "25136": {
+      "collection": "jazz",
+      "title": "Don't leave me, daddy",
+      "year": 1917,
+      "contributors": [
+        "Veo, Harold -- Conductor",
+        "Harold Veo's Orchestra -- Musical Group",
+        "Verges, Joe -- Composer",
+        "Hildreth, R. E. -- Arranger"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-jazz/Dont-leave-me-Daddy_jukebox-25136_001_00-00-00.wav"
+      ],
+      "sha256": [
+        "6aa97ac2f7374624e945e41546474235136a3903788779c7a876dbc53d30fc5b"
+      ]
+    },
+    "124944": {
+      "collection": "opera",
+      "title": "Anvil chorus",
+      "year": 1907,
+      "contributors": [
+        "Verdi, Giuseppe -- Composer",
+        "Victor Orchestra -- Musical Group",
+        "Tobani, Theodore Moses -- Arranger",
+        "Rogers, Walter B.  -- Conductor"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Anvil-chorus_jukebox-124944_001_00-01-09.wav"
+      ],
+      "sha256": [
+        "c4a7acce09b03b5f5e22e6861d3c14ec34b28c84f3c1b104a2e2d6da3bb49a0f"
+      ]
+    },
+    "3936": {
+      "collection": "opera",
+      "title": "Anvil chorus",
+      "year": 1902,
+      "contributors": [
+        "Verdi, Giuseppe -- Composer",
+        "Kendle's First Regiment Band -- Musical Group"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Anvil-chorus_jukebox-3936_001_00-01-08.wav"
+      ],
+      "sha256": [
+        "50097468e62b643de80e63c30a810df1004fbc76ac2fa506479547b9d5825484"
+      ]
+    },
+    "121073": {
+      "collection": "opera",
+      "title": "Miserere",
+      "year": 1905,
+      "contributors": [
+        "Rogers, Walter B.  -- Instrumentalist -- Cornet",
+        "Pryor, Arthur -- Instrumentalist -- Trombone",
+        "Verdi, Giuseppe -- Composer",
+        "Arthur Pryor's Orchestra -- Musical Group"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Miserere_jukebox-121073_001_00-00-40.wav"
+      ],
+      "sha256": [
+        "fa607cc3046d23ce575498263098e6691f36e2824c0b56835b26552943f0073c"
+      ]
+    },
+    "126417": {
+      "collection": "opera",
+      "title": "Miserere",
+      "year": 1908,
+      "contributors": [
+        "Stevenson, Elise -- Vocalist -- Soprano Vocal",
+        "Verdi, Giuseppe -- Composer",
+        "Stanley, Frank C. -- Vocalist -- Bass Vocal",
+        "Macdonough, Harry -- Vocalist -- Tenor Vocal",
+        "Dudley, S. H. -- Vocalist -- Baritone Vocal",
+        "Hooley, William F.  -- Vocalist -- Bass Vocal",
+        "Campbell, Albert -- Vocalist -- Tenor Vocal",
+        "Bieling, John H.  -- Vocalist -- Tenor Vocal",
+        "Victor Orchestra -- Musical Group"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Miserere_jukebox-126417_001_00-01-32.wav"
+      ],
+      "sha256": [
+        "f6b49902b46c09e138fc750bb41e95ea3e64816749e310d016261a654c893b52"
+      ]
+    },
+    "11761": {
+      "collection": "classical",
+      "title": "Habanera",
+      "year": 1914,
+      "contributors": [
+        "Rogers, Walter B.  -- Conductor",
+        "Farrar, Geraldine -- Vocalist -- Soprano Vocal",
+        "Bizet, Georges -- Composer"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Habanera_jukebox-11761_001_00-03-02.wav"
+      ],
+      "sha256": [
+        "cc559463d91389f893c922b470dad69a6e852f1e0bfce94993f2261aaf1a8043"
+      ]
+    },
+    "124858": {
+      "collection": "classical",
+      "title": "Habanera",
+      "year": 1907,
+      "contributors": [
+        "Bizet, Georges -- Composer",
+        "Calv\u00e9, Emma -- Vocalist -- Soprano Vocal",
+        "Victor Orchestra -- Musical Group"
+      ],
+      "urls": [
+        "https://s3.amazonaws.com/citizen-dj-assets.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Habanera_jukebox-124858_001_00-02-46.wav"
+      ],
+      "sha256": [
+        "76813538b34d530433113fd3b8d813b453f8d1a0ed14d120639ebc8b5cfc9ea3"
+      ]
+    }
+  }
+}

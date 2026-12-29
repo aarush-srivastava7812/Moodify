@@ -1,0 +1,7 @@
+# R1 closure plan, frozen before new trials
+
+1. Verify both sample rates, end frames, cache interruption, mutation, invalid audio and channel risks. Keep the prior search intact.
+2. Benchmark real audio section labels from MSAF SALAMI and SPAM. Check one-to-one whole-interval agreement within 400 ms, exclude silence and disputed or unavailable labels. Use matching precomputed features only if accessible for local research. Do not treat section labels as proof of identical melodies.
+3. Render six independent procedural test families with exact sample boundaries and retained parts following check_returns.py. First three development, last three sealed until the rule is fixed. One short and one long minimum per split. Include contrasting timbre, changed duration, buried, decoy and empty. Continuous search across split, never hand the search the expected position. Report recall at three, reviewed and false suggestions separately. Controls cannot substitute for performed music.
+4. Recheck Grace with harmonic salience and existing contour controls. Require better than every shuffled control in both recordings and no equivalent distractor result before proposing a link. Never manufacture labels.
+5. Run a fixed regression suite and archive evidence, including damage and withheld examples. Keep R2 pending human review of the transfer, buried case, rejection and failure. No new model or product changes.

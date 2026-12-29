@@ -2,11 +2,17 @@
 
 **Proposed scope · awaiting the owner’s decision · no application code**
 
+**Next chat** · Read the [decision record and proposed first session](NEXT-CHAT.md) and [audience research and council verdict](AUDIENCE-RESEARCH.md). The latest proposal starts with a moment a listener has already tried to understand. The earlier technical tests remain separate.
+
 A listener points to a moment and asks *why does that feel different this time?* Moodify should find a useful comparison, explain one audible difference in ordinary language, let the listener test it, and admit when the explanation fails.
 
 Start with [the research and examples](RESEARCH.md) or [the proposed measures and experiment](METRICS.md).
 
 The second pass compares [game scores and musical storytelling](STORY.md) with [research on learning, attention and composition](LISTENING-LAB.md). It proposes a new first test for storytelling. Does hearing one new fact change what a listener notices in an unchanged recording? The earlier impact test remains a separate option for testing the audio engine.
+
+For the next decision, see the [implementation plan](IMPLEMENTATION-PLAN.md), [engineering readiness review](PREIMPLEMENTATION-REVIEW.md) and [pilot protocol](PILOT-PROTOCOL.md). The recommended first step is a blind comparison of one original musical idea, its returns and convincing near misses. All stages remain proposals.
+
+Before deciding on R1, read the [proposed listener check and engineering safeguards](ENGINEERING.md). It asks whether a hand-picked comparison is useful, what could fool us and when to stop. The [Codex instructions](AGENTS.md) describe how to check library versions with Context7 and keep evaluation evidence separate.
 
 ## What a useful answer sounds like
 
