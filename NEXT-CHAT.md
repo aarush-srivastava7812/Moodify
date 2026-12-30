@@ -135,3 +135,4 @@ R2 [final decision](R2-FINAL.md) closes matcher development. Reject automatic ca
 Owner advanced to R3 with R2 validation deferred. See [R3 plan](R3-PLAN.md) and [first checkpoint](R3-RESULTS.md). Real role exchange candidate dv1 beat 248. Verify idea identity and audio roles next. Ask before training.
 R3 [mixed source study](R3-MIX.md) tested two frozen HDemucs checkpoints. Keep original mix for instrumental search. Level switches measured. Natural role and idea transfer labels still needed. Ask before training.
 R3 [instrument and theme comparison](R3-THEME.md) includes Beethoven 9 I, measures 321 and 371. Score roles corroborated. Recording alignment and automatic instrument identity remain unverified. Ask before training.
+R3 [closure](R3-CLOSURE.md) completed the comparisons including three approved Mozart-only fits. Checkpoint C failed transfer criteria. Keep weights local and require fresh approval for future training. R2 natural validation deferred.
