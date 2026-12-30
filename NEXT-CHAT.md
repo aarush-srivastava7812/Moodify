@@ -136,3 +136,4 @@ Owner advanced to R3 with R2 validation deferred. See [R3 plan](R3-PLAN.md) and 
 R3 [mixed source study](R3-MIX.md) tested two frozen HDemucs checkpoints. Keep original mix for instrumental search. Level switches measured. Natural role and idea transfer labels still needed. Ask before training.
 R3 [instrument and theme comparison](R3-THEME.md) includes Beethoven 9 I, measures 321 and 371. Score roles corroborated. Recording alignment and automatic instrument identity remain unverified. Ask before training.
 R3 [closure](R3-CLOSURE.md) completed the comparisons including three approved Mozart-only fits. Checkpoint C failed transfer criteria. Keep weights local and require fresh approval for future training. R2 natural validation deferred.
+R4 [first results](R4-RESULTS.md) and [plan](R4-PLAN.md). Review the original A and B exchange. Independent sung word marks and listener judgments pending. No training without fresh approval.
