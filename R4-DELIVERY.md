@@ -39,3 +39,15 @@ The solo first proposal starts at 1.98 s against the 1.50 s visual estimate. A s
 ### Replay
 
 From the pilot folder use the R2 Python environment, original exchange4 inputs and existing R3/R4 checkpoints. FFmpeg must include rubberband. Run r4_delivery.py delivery4 and r4_singing.py singing4.json with fresh output names. Local key.json records manipulations. The second script retains only numerical timing estimates. Existing files remain separate. Do not tune on these examples.
+
+## Clip audit and published evidence
+
+The pitch clip replaces the entire 351 ms reply interval labeled did by Zira. It shifts pitch by about three semitones and matches interval RMS. The interval can include neighboring sound. The listener heard an alien sound, so exclude the clip as a natural emphasis example. The exact cause of that perception was not isolated.
+
+The last clip contains exactly 3969 inserted zero samples at 22050 Hz, starting 2.758685 s into the exchange. Samples before and after match neutral exactly after allowing for the insertion. The reply source begins at 2.594059 s, and 1195 samples before the cut within that reply were nonzero. The cut used an engine word event with no independently checked acoustic boundary. The listener heard the pause in the wrong place. Withdraw the claim that this clip demonstrates a pause before I.
+
+[Breen et al. 2010](https://web.mit.edu/evlab/assets/papers/Breen_et_al_2010_LCP.pdf) elicited spoken focus with different preceding questions and recorded speakers producing the same target sentences. They measured pitch, duration and intensity and tested whether listeners could identify the intended question. Some early pilots without correctness feedback yielded chance performance. The result supports context-driven recording and task-specific testing. It offers no general mapping from a pitch boost to communicative intent.
+
+[Palmer and Kelly 1992](https://www.sciencedirect.com/science/article/pii/0749596X9290027U) asked vocalists to perform settings with linguistic stress and musical meter aligned or misaligned. Both factors independently affected sung duration. [Johnson, Huron and Collister 2014](https://d-scholarship.pitt.edu/downloads/b85eed5c-e9a1-4723-951a-62a250460a0a) tested word identification with 27 listeners and recorded phrases from six singers. Melisma and mismatches between musical rhythm and speech prosody reduced intelligibility. These results support measuring text setting and testing lyric recognition. They do not validate recovery of an intended contrast from singing.
+
+Pause further synthetic contrast edits. A future contrast test should start with naturally spoken or sung takes elicited by distinct contexts, a verified acoustic boundary and a naturalness screen. Withhold the eliciting context from listeners during the intent test and permit an unsure answer. Measure intelligibility, perceived prominence and inferred intent separately. The first feasible Moodify scope is editable word timing and replay with measured delivery cues. Intent detection from singing remains unvalidated.
