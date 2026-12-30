@@ -139,3 +139,4 @@ R3 [closure](R3-CLOSURE.md) completed the comparisons including three approved M
 R4 [first results](R4-RESULTS.md) and [plan](R4-PLAN.md). Review the original A and B exchange. Independent sung word marks and listener judgments pending. No training without fresh approval.
 R4 first exchange review recorded in R4-RESULTS.md. Meaning contrast inconclusive. Do not repeat the same listening questions. Independent sung timing and correction cost remain pending.
 R4 [delivery and solo check](R4-DELIVERY.md) covers pitch, duration, pauses and singing timing proxies. Independent sung timing and human interpretation pending. Ask before training.
+R4 owner scope now focuses on measurable vocal changes. See R4-TIMELINE.md for the local analyzer, AI evidence format and limits. No further semantic editing required.
